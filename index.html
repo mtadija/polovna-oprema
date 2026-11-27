@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Tadija Majstorovic">
+<meta name="description" content="Polovna graficka oprema - oglasi, aukcije i stecajevi slozeni po tipu masine">
+<title>Polovna graficka oprema</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* raspored: zaglavlje sa pregledima, traka tipova masina u procesnim bojama (C, M, Y, K i jedna spot), lepljivi filteri, grupe po tipu i podtipu */
+  --bg: #f2f3ef;
+  --surface: #ffffff;
+  --ink: #1a1e23;
+  --muted: #5a636d;
+  --line: #d6d9d2;
+  --accent: #0a5aa8;
+  --accent-soft: #e3eefa;
+  --c1: #0091c6;
+  --c2: #c0166f;
+  --c3: #b88a00;
+  --c4: #4b5661;
+  --c5: #cf5519;
+  --warn: #a96300;
+  --warn-soft: #fbefd9;
+  --crit: #b3261e;
+  --crit-soft: #fbe4e2;
+  --font-display: "IBM Plex Sans Condensed", "Arial Narrow", "Segoe UI", sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131619; --surface: #1c2025; --ink: #e7e9ec; --muted: #9aa3ad; --line: #2f353c;
+    --accent: #72b4f6; --accent-soft: #1d2e42;
+    --c1: #39b9ea; --c2: #e860ad; --c3: #e2bc45; --c4: #9aa5b1; --c5: #f28c58;
+    --warn: #e3a94e; --warn-soft: #36290f; --crit: #f27b72; --crit-soft: #3a1d1b;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 15px/1.45 var(--font-body); }
+.omot { max-width: 1340px; margin: 0 auto; padding: 22px 20px 48px; display: flex; flex-direction: column; gap: 16px; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+[hidden] { display: none !important; }
+
+.vrh { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: flex-end; justify-content: space-between; border-bottom: 2px solid var(--ink); padding-bottom: 12px; }
+h1 { margin: 0; font: 700 30px/1.08 var(--font-display); letter-spacing: .02em; text-transform: uppercase; text-wrap: balance; }
+.stanje { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+.kartice { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+.kartice a { font: 600 16px/1.2 var(--font-display); color: var(--muted); text-decoration: none; padding: 6px 0; border-bottom: 3px solid transparent; }
+.kartice a:hover { color: var(--ink); }
+.kartice a.akt { color: var(--ink); border-bottom-color: var(--accent); }
+
+.pregled { display: flex; flex-direction: column; gap: 14px; }
+.tipovi { display: flex; flex-wrap: wrap; gap: 8px; }
+.tip { display: flex; align-items: baseline; gap: 8px; padding: 8px 12px; background: var(--surface); color: var(--ink); border: 1px solid var(--line); border-left: 6px solid var(--k, var(--muted)); border-radius: 4px; cursor: pointer; font: 600 16px/1.2 var(--font-display); }
+.tip span { font: 500 13px var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.tip:hover { border-color: var(--ink); border-left-color: var(--k, var(--muted)); }
+.tip[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); border-left-color: var(--k, var(--muted)); }
+.tip[aria-pressed="true"] span { color: var(--surface); }
+.k1 { --k: var(--c1); } .k2 { --k: var(--c2); } .k3 { --k: var(--c3); } .k4 { --k: var(--c4); } .k5 { --k: var(--c5); }
+
+.filteri { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 10px 0; border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; }
+.polje { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.polje label { font: 600 11px/1.2 var(--font-display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+input[type="search"], select { font: 400 14px/1.3 var(--font-body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 6px 8px; min-width: 0; max-width: 100%; }
+#q { width: 240px; }
+.kvacice { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; flex-basis: 100%; }
+.kvacice label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.sazetak { margin: 0; color: var(--muted); font-size: 14px; }
+.sazetak b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.grupa { display: flex; flex-direction: column; gap: 10px; }
+.grupa > h2 { margin: 10px 0 0; font: 700 21px/1.15 var(--font-display); text-transform: uppercase; letter-spacing: .03em; padding-left: 10px; border-left: 8px solid var(--k, var(--muted)); }
+.grupa > h2 span { font: 500 14px var(--font-mono); color: var(--muted); margin-left: 6px; }
+.podgrupa { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.podgrupa > h3 { margin: 0; padding: 9px 12px; font: 600 16px/1.2 var(--font-display); border-bottom: 1px solid var(--line); display: flex; gap: 8px; align-items: baseline; }
+.podgrupa > h3 span { font: 500 13px var(--font-mono); color: var(--muted); }
+.glava, .red { display: grid; grid-template-columns: minmax(230px, 3.4fr) 50px minmax(118px, 1.25fr) minmax(108px, 1.15fr) 110px minmax(120px, 1.4fr); gap: 4px 12px; padding: 8px 12px; align-items: start; }
+.glava { font: 600 11px/1.2 var(--font-display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); }
+.red { border-bottom: 1px solid var(--line); font-size: 14px; overflow-wrap: anywhere; }
+.red:last-child { border-bottom: 0; }
+.red.nestao .c-naziv a, .red.nestao .c-naziv > span { text-decoration: line-through; color: var(--muted); }
+.c-naziv a, .c-naziv > span { font-size: 15px; }
+.c-god, .c-cena { font-variant-numeric: tabular-nums; }
+.c-cena b { font-weight: 600; }
+.nap { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.sitno { color: var(--muted); font-size: 13px; }
+.oz { display: inline-block; font: 500 11px/1.55 var(--font-mono); padding: 0 6px; border-radius: 3px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; vertical-align: 1px; }
+.oz-novo { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.oz-prom, .oz-upoz { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
+.oz-nest, .oz-hitno { background: var(--crit-soft); border-color: var(--crit); color: var(--crit); }
+.prazno { margin: 0; padding: 14px 12px; color: var(--muted); }
+
+.tragovi { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
+.trag { background: var(--surface); border: 1px solid var(--line); border-left: 6px solid var(--c4); border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; overflow-wrap: anywhere; }
+.trag h3 { margin: 0; font: 600 17px/1.2 var(--font-display); text-wrap: balance; }
+.trag p { margin: 0; }
+.trag .et { font: 600 11px/1.2 var(--font-display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); display: block; }
+.tabela-omot { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+th { font: 600 11px/1.2 var(--font-display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+tr:last-child td { border-bottom: 0; }
+.podnozje { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 12px; }
+
+@media (max-width: 900px) {
+  .glava { display: none; }
+  .red { grid-template-columns: 1fr 1fr; }
+  .red .c-naziv { grid-column: 1 / -1; }
+  .red [data-l]:not(:empty)::before { content: attr(data-l) ": "; color: var(--muted); font-size: 12px; }
+  #q { width: 100%; }
+  .filteri { position: static; }
+  h1 { font-size: 25px; }
+}
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .omot { padding: 14px 12px 40px; gap: 12px; }
+  h1 { font-size: 22px; }
+  .vrh { gap: 8px; }
+  .kartice { flex-wrap: nowrap; overflow-x: auto; gap: 4px 16px; width: 100%; padding-bottom: 2px; }
+  .kartice a { white-space: nowrap; padding: 10px 0; }
+  .tipovi { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+  .tip { white-space: nowrap; flex: 0 0 auto; padding: 10px 12px; }
+  .filteri { gap: 8px; }
+  .filteri .polje { flex: 1 1 46%; }
+  .filteri .polje:first-child { flex-basis: 100%; }
+  .filteri select, .filteri input[type="search"] { width: 100%; padding: 9px 8px; font-size: 16px; }
+  .kvacice { gap: 10px 16px; font-size: 15px; }
+  .kvacice input { width: 20px; height: 20px; }
+  .glava, .red { padding: 10px; }
+  .red { font-size: 15px; gap: 4px 10px; }
+  .c-naziv a, .c-naziv > span { font-size: 16px; }
+  .grupa > h2 { font-size: 19px; }
+  .tragovi { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: no-preference) { .tip { transition: background-color .12s, border-color .12s; } }
+</style>
+</head>
+<body>
+<div class="omot">
+  <header class="vrh">
+    <div>
+      <h1>Polovna graficka oprema</h1>
+      <p class="stanje" id="stanje">Ucitavanje liste...</p>
+    </div>
+    <nav class="kartice" aria-label="Pregledi">
+      <a href="#oglasi" data-v="oglasi">Oglasi</a>
+      <a href="#aukcije" data-v="aukcije">Aukcije i rokovi</a>
+      <a href="#tragovi" data-v="tragovi">Stecajevi i tragovi</a>
+      <a href="#izvori" data-v="izvori">Izvori</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="pregled" id="v-oglasi">
+      <div class="tipovi" id="tipovi" role="group" aria-label="Tip masine"></div>
+      <div class="filteri">
+        <div class="polje"><label for="q">Pretraga</label><input type="search" id="q" placeholder="proizvodjac, model, mesto..." autocomplete="off"></div>
+        <div class="polje"><label for="f-reg">Region</label><select id="f-reg"><option value="">Svi</option><option value="srb">Srbija</option><option value="region">Region</option><option value="evropa">Evropa</option><option value="van">Van Evrope</option><option value="nepoznato">Nepoznato</option></select></div>
+        <div class="polje"><label for="f-izvor">Izvor</label><select id="f-izvor"><option value="">Svi</option></select></div>
+        <div class="polje"><label for="f-sort">Redosled</label><select id="f-sort"><option value="blizina">Blize prvo</option><option value="god">Godiste - novije prvo</option><option value="cena">Cena - niza prvo</option><option value="rok">Rok aukcije - skoriji prvo</option><option value="novo">Dodato - novije prvo</option></select></div>
+        <div class="kvacice">
+          <label><input type="checkbox" id="f-cena"> Sa cenom</label>
+          <label><input type="checkbox" id="f-auk"> Samo aukcije</label>
+          <label><input type="checkbox" id="f-novo"> Samo novo</label>
+          <label><input type="checkbox" id="f-neotv"> Samo neotvoreni</label>
+          <label><input type="checkbox" id="f-nest"> Prikazi nestale</label>
+        </div>
+      </div>
+      <p class="sazetak" id="sazetak"></p>
+      <div id="lista"></div>
+    </section>
+
+    <section class="pregled" id="v-aukcije" hidden>
+      <p class="sazetak">Lotovi na aukcijama, po roku. Vremena su po srednjoevropskom vremenu; "zatvaranje od" je najraniji trenutak zatvaranja.</p>
+      <div id="aukcije-lista"></div>
+    </section>
+
+    <section class="pregled" id="v-tragovi" hidden>
+      <p class="sazetak">Firme u stecaju i aukcije koje vredi pratiti i kada oglas jos ne postoji.</p>
+      <div class="tragovi" id="tragovi-lista"></div>
+    </section>
+
+    <section class="pregled" id="v-izvori" hidden>
+      <p class="sazetak" id="izvori-uvod"></p>
+      <div class="tabela-omot"><table id="izvori-tabela"></table></div>
+    </section>
+  </main>
+
+  <footer class="podnozje">Klik na naziv otvara oglas na sajtu prodavca. Autor: Tadija Majstorovic, JPC Jovsic Printing Centar.</footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  const KAT = {1: 'Stampa 8+ boja', 2: 'Brosirani povez', 3: 'Savijacice', 4: 'Papir - lageri', 5: 'Manja dorada'};
+  const REG_RED = {srb: 0, region: 1, evropa: 2, nepoznato: 3, van: 4};
+  const PREGLEDI = ['oglasi', 'aukcije', 'tragovi', 'izvori'];
+  const PODTIP_RED = {
+    1: ['8 boja, B1/A1', '10 boja, B1/A1', '8 boja, B2', '10 boja, B2', '8 boja, veliki format'],
+    3: ['B1 (ulaz 76 cm i vise)', 'B2 i manje (ulaz do 66 cm)', 'Format nije naveden'],
+    4: ['Papir u tabacima', 'Papir u rolnama', 'Karton u tabacima', 'Mesoviti lotovi']
+  };
+
+  const S = {oglasi: [], tragovi: [], meta: {}, otvoreno: {}, kat: 0, pregled: 'oglasi', ucitano: false};
+
+  const $ = function (id) { return document.getElementById(id); };
+  const esc = function (s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c];
+    });
+  };
+  const cistId = function (id) { return String(id || '').replace(/[^A-Za-z0-9_]/g, ''); };
+  const sigLink = function (u) { return /^https?:\/\//i.test(u || '') ? u : ''; };
+  const dvaC = function (n) { return String(n).padStart(2, '0'); };
+  const danas = function () { const d = new Date(); return d.getFullYear() + '-' + dvaC(d.getMonth() + 1) + '-' + dvaC(d.getDate()); };
+  const fmtD = function (iso) { return iso && iso.length >= 10 ? iso.slice(8, 10) + '.' + iso.slice(5, 7) + '.' + iso.slice(0, 4) : ''; };
+  const brDana = function (iso) {
+    const a = new Date(iso.slice(0, 10) + 'T00:00:00'); const b = new Date(danas() + 'T00:00:00');
+    return Math.round((a - b) / 86400000);
+  };
+  const naziv = function (o) { return (o.pro && o.pro !== '-' ? o.pro + ' ' : '') + (o.model || ''); };
+  const jeNovo = function (o) { return !!S.meta.pocetak && o.prvi === S.meta.datum && o.prvi > S.meta.pocetak; };
+  const promenaCene = function (o) { return !!(o.ist && o.ist.length && o.ist[o.ist.length - 1].d === S.meta.datum); };
+  const jeAukcija = function (o) { return /^aukcija/.test(o.tip || ''); };
+
+  function prolazi(o, q) {
+    if (S.kat && o.kat !== S.kat) return false;
+    if (!o.akt && !$('f-nest').checked) return false;
+    const reg = $('f-reg').value; if (reg && o.reg !== reg) return false;
+    const iz = $('f-izvor').value; if (iz && o.izvor !== iz) return false;
+    if ($('f-cena').checked && !o.eur) return false;
+    if ($('f-auk').checked && !jeAukcija(o)) return false;
+    if ($('f-novo').checked && !jeNovo(o)) return false;
+    if ($('f-neotv').checked && S.otvoreno[o.id]) return false;
+    if (q.length) {
+      const t = (naziv(o) + ' ' + (o.lok || '') + ' ' + (o.izvor || '') + ' ' + (o.nap || '') + ' ' + (o.podtip || '') + ' ' + (o.god || '')).toLowerCase();
+      for (let i = 0; i < q.length; i++) if (t.indexOf(q[i]) < 0) return false;
+    }
+    return true;
+  }
+
+  function poredak() {
+    const s = $('f-sort').value;
+    const tekst = function (a, b) { return naziv(a).localeCompare(naziv(b)); };
+    if (s === 'god') return function (a, b) { return (b.god || 0) - (a.god || 0) || tekst(a, b); };
+    if (s === 'cena') return function (a, b) { return (a.eur || 1e15) - (b.eur || 1e15) || tekst(a, b); };
+    if (s === 'rok') return function (a, b) { return (a.rok_iso || '9') < (b.rok_iso || '9') ? -1 : (a.rok_iso || '9') > (b.rok_iso || '9') ? 1 : tekst(a, b); };
+    if (s === 'novo') return function (a, b) { return (b.prvi || '') < (a.prvi || '') ? -1 : (b.prvi || '') > (a.prvi || '') ? 1 : tekst(a, b); };
+    const rr = function (o) { return REG_RED[o.reg] == null ? 3 : REG_RED[o.reg]; };
+    return function (a, b) { return (rr(a) - rr(b)) || ((b.god || 0) - (a.god || 0)) || tekst(a, b); };
+  }
+
+  function rokHTML(o) {
+    if (!o.rok || o.rok === '-') return '';
+    let h = esc(o.rok);
+    if (o.rok_iso && o.akt) {
+      const n = brDana(o.rok_iso);
+      const t = n < 0 ? 'rok prosao' : n === 0 ? 'danas' : n === 1 ? 'sutra' : 'za ' + n + ' dana';
+      h += ' <span class="oz ' + (n <= 3 ? 'oz-hitno' : n <= 7 ? 'oz-upoz' : '') + '">' + t + '</span>';
+    }
+    return h;
+  }
+
+  function redHTML(o) {
+    const link = sigLink(o.link); const oz = [];
+    if (jeNovo(o)) oz.push('<span class="oz oz-novo">novo</span>');
+    if (promenaCene(o)) oz.push('<span class="oz oz-prom">cena promenjena</span>');
+    if (!o.akt) oz.push('<span class="oz oz-nest">nema ga vise' + (o.nestao ? ' od ' + fmtD(o.nestao) : '') + '</span>');
+    if (S.otvoreno[o.id]) oz.push('<span class="oz">otvoreno ' + esc(fmtD(String(S.otvoreno[o.id])).slice(0, 6)) + '</span>');
+    const ime = (o.pro && o.pro !== '-' ? '<b>' + esc(o.pro) + '</b> ' : '') + esc(o.model);
+    const staro = promenaCene(o) ? '<div class="nap">ranije: ' + esc(o.ist[o.ist.length - 1].cena) + '</div>' : '';
+    return '<div class="red' + (o.akt ? '' : ' nestao') + '">' +
+      '<div class="c-naziv">' + (link ? '<a href="' + esc(link) + '" target="_blank" rel="noopener" data-otv="' + cistId(o.id) + '">' + ime + '</a>' : '<span>' + ime + '</span>') +
+      (oz.length ? ' ' + oz.join(' ') : '') + (o.nap ? '<div class="nap">' + esc(o.nap) + '</div>' : '') + '</div>' +
+      '<div class="c-god" data-l="Godiste">' + esc(o.god || '') + '</div>' +
+      '<div class="c-cena" data-l="Cena">' + (o.eur ? '<b>' + esc(o.cena) + '</b>' : esc(o.cena)) + staro + '</div>' +
+      '<div data-l="Lokacija">' + esc(o.lok) + '</div>' +
+      '<div data-l="Izvor">' + esc(o.izvor) + (jeAukcija(o) ? '<div class="nap">' + esc(o.tip) + '</div>' : '') + '</div>' +
+      '<div data-l="Rok">' + rokHTML(o) + '</div></div>';
+  }
+  const GLAVA = '<div class="glava"><div>Masina</div><div>God.</div><div>Cena</div><div>Lokacija</div><div>Izvor</div><div>Rok</div></div>';
+
+  function crtajTipove() {
+    const br = {0: 0};
+    S.oglasi.forEach(function (o) { if (o.akt) { br[o.kat] = (br[o.kat] || 0) + 1; br[0]++; } });
+    let h = '<button type="button" class="tip" data-kat="0" aria-pressed="' + (S.kat === 0) + '">Sve <span>' + br[0] + '</span></button>';
+    Object.keys(KAT).forEach(function (k) {
+      h += '<button type="button" class="tip k' + k + '" data-kat="' + k + '" aria-pressed="' + (S.kat === Number(k)) + '">' + KAT[k] + ' <span>' + (br[k] || 0) + '</span></button>';
+    });
+    $('tipovi').innerHTML = h;
+  }
+
+  function crtajOglase() {
+    crtajTipove();
+    const q = $('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const vid = S.oglasi.filter(function (o) { return prolazi(o, q); }).sort(poredak());
+    const akt = S.oglasi.filter(function (o) { return o.akt; });
+    $('sazetak').innerHTML = 'Prikazano <b>' + vid.length + '</b> od <b>' + akt.length + '</b> oglasa. Novo od proslog osvezavanja: <b>' +
+      akt.filter(jeNovo).length + '</b>. Lotova na aukcijama: <b>' + akt.filter(jeAukcija).length + '</b>.';
+    let h = '';
+    Object.keys(KAT).forEach(function (k) {
+      const uKat = vid.filter(function (o) { return o.kat === Number(k); });
+      if (!uKat.length) return;
+      const grupe = {};
+      uKat.forEach(function (o) { (grupe[o.podtip] = grupe[o.podtip] || []).push(o); });
+      const red = PODTIP_RED[k] || [];
+      const imena = Object.keys(grupe).sort(function (a, b) {
+        const ia = red.indexOf(a), ib = red.indexOf(b);
+        if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+        return grupe[b].length - grupe[a].length || a.localeCompare(b);
+      });
+      h += '<section class="grupa k' + k + '"><h2>' + KAT[k] + '<span>' + uKat.length + '</span></h2>';
+      imena.forEach(function (p) {
+        h += '<div class="podgrupa"><h3>' + esc(p) + '<span>' + grupe[p].length + '</span></h3>' + GLAVA + grupe[p].map(redHTML).join('') + '</div>';
+      });
+      h += '</section>';
+    });
+    $('lista').innerHTML = h || '<p class="prazno">Nijedan oglas ne prolazi izabrane filtere.</p>';
+  }
+
+  function crtajAukcije() {
+    const l = S.oglasi.filter(function (o) { return o.akt && jeAukcija(o); })
+      .sort(function (a, b) { return (a.rok_iso || '9') < (b.rok_iso || '9') ? -1 : 1; });
+    $('aukcije-lista').innerHTML = l.length ? '<div class="podgrupa">' + GLAVA + l.map(redHTML).join('') + '</div>' : '<p class="prazno">Trenutno nema lotova na aukcijama.</p>';
+  }
+
+  function crtajTragove() {
+    $('tragovi-lista').innerHTML = S.tragovi.map(function (t) {
+      const l = [sigLink(t.link1), sigLink(t.link2)].filter(Boolean).map(function (u, i) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">Izvor ' + (i + 1) + '</a>'; }).join(' ');
+      return '<article class="trag"><h3>' + esc(t.naziv) + '</h3><p class="sitno">' + esc(t.mesto) + '</p><p>' + esc(t.opis) + '</p>' +
+        '<p><span class="et">Status</span>' + esc(t.status) + '</p><p><span class="et">Sta pratiti</span>' + esc(t.pratiti) + '</p>' +
+        '<p>' + l + (t.izvor ? ' <span class="sitno">' + esc(t.izvor) + '</span>' : '') + '</p></article>';
+    }).join('') || '<p class="prazno">Nema upisanih tragova.</p>';
+  }
+
+  function crtajIzvore() {
+    const m = S.meta; const r = m.rezime || {};
+    $('izvori-uvod').innerHTML = 'Poslednje osvezavanje: <b>' + esc(fmtD(m.datum)) + '</b>' + (m.prethodni ? ', prethodno ' + esc(fmtD(m.prethodni)) : '') +
+      '. Promene u poslednjem osvezavanju: novih <b>' + (Number(r.novi) || 0) + '</b>, nestalih <b>' + (Number(r.nestali) || 0) + '</b>, promena cene <b>' + (Number(r.promene_cene) || 0) + '</b>.';
+    $('izvori-tabela').innerHTML = '<thead><tr><th>Izvor</th><th>Vrsta</th><th>Sta je pregledano</th><th>Rezultat</th><th>Nacin pristupa</th></tr></thead><tbody>' +
+      (m.pokrivenost || []).filter(function (p) { return !/posta/i.test((p.izvor || '') + ' ' + (p.vrsta || '')); }).map(function (p) {
+        const u = sigLink(p.adresa);
+        return '<tr><td>' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(p.izvor) + '</a>' : esc(p.izvor)) + '</td><td>' + esc(p.vrsta) +
+          '</td><td>' + esc(p.pregledano) + '</td><td>' + esc(p.rezultat) + '</td><td>' + esc(p.pristup) + '</td></tr>';
+      }).join('') + '</tbody>';
+  }
+
+  function crtajSve() {
+    if (!S.ucitano) return;
+    if (S.pregled === 'oglasi') crtajOglase();
+    else if (S.pregled === 'aukcije') crtajAukcije();
+    else if (S.pregled === 'tragovi') crtajTragove();
+    else crtajIzvore();
+  }
+
+  function prikaziPregled() {
+    let v = (location.hash || '').replace('#', '');
+    if (PREGLEDI.indexOf(v) < 0) v = 'oglasi';
+    S.pregled = v;
+    PREGLEDI.forEach(function (p) { $('v-' + p).hidden = p !== v; });
+    document.querySelectorAll('.kartice a').forEach(function (a) { a.classList.toggle('akt', a.getAttribute('data-v') === v); });
+    crtajSve();
+  }
+
+  /* "otvoreno" se pamti samo u ovom pregledacu, nigde se ne salje */
+  function oznaciOtvoreno(id) {
+    id = cistId(id);
+    if (!id || S.otvoreno[id]) return;
+    S.otvoreno[id] = danas();
+    try { localStorage.setItem('pgo-otvoreno', JSON.stringify(S.otvoreno)); } catch (e) { /* bez lokalnog cuvanja */ }
+    setTimeout(crtajSve, 0);
+  }
+
+  function zapamtiFiltere() {
+    try { localStorage.setItem('pgo-filter', JSON.stringify({kat: S.kat, sort: $('f-sort').value})); } catch (e) { /* bez lokalnog cuvanja */ }
+  }
+
+  function poveziDogadjaje() {
+    document.addEventListener('click', function (e) {
+      const a = e.target.closest('a[data-otv]');
+      if (a) { oznaciOtvoreno(a.getAttribute('data-otv')); return; }
+      const d = e.target.closest('[data-kat]');
+      if (d) { S.kat = Number(d.getAttribute('data-kat')) || 0; zapamtiFiltere(); crtajSve(); }
+    });
+    let sat = null;
+    $('q').addEventListener('input', function () { clearTimeout(sat); sat = setTimeout(crtajSve, 180); });
+    ['f-reg', 'f-izvor', 'f-sort', 'f-cena', 'f-auk', 'f-novo', 'f-neotv', 'f-nest'].forEach(function (id) {
+      $(id).addEventListener('change', function () { zapamtiFiltere(); crtajSve(); });
+    });
+    window.addEventListener('hashchange', prikaziPregled);
+  }
+
+  async function fajl(put) {
+    const r = await fetch(put, {cache: 'no-cache'});
+    if (!r.ok) throw new Error(put + ' ' + r.status);
+    return r.json();
+  }
+
+  async function start() {
+    poveziDogadjaje();
+    try {
+      const p = await Promise.all([fajl('data/oglasi.json'), fajl('data/tragovi.json'), fajl('data/meta.json')]);
+      S.oglasi = Array.isArray(p[0]) ? p[0] : []; S.tragovi = Array.isArray(p[1]) ? p[1] : []; S.meta = p[2] || {};
+    } catch (e) {
+      $('stanje').textContent = 'Lista nije ucitana. Osvezi stranicu za nekoliko minuta.';
+      return;
+    }
+    S.ucitano = true;
+    $('stanje').textContent = 'Stanje na dan ' + fmtD(S.meta.datum) + '. Osvezava se svakog dana ujutru.';
+    const izvori = {}; S.oglasi.forEach(function (o) { izvori[o.izvor] = (izvori[o.izvor] || 0) + 1; });
+    $('f-izvor').innerHTML = '<option value="">Svi</option>' + Object.keys(izvori).sort(function (a, b) { return izvori[b] - izvori[a]; })
+      .map(function (i) { return '<option value="' + esc(i) + '">' + esc(i) + ' (' + izvori[i] + ')</option>'; }).join('');
+    try {
+      const o = JSON.parse(localStorage.getItem('pgo-otvoreno') || '{}');
+      if (o && typeof o === 'object') Object.keys(o).forEach(function (k) { if (typeof o[k] === 'string') S.otvoreno[cistId(k)] = o[k]; });
+      const f = JSON.parse(localStorage.getItem('pgo-filter') || '{}') || {};
+      if (KAT[f.kat]) S.kat = Number(f.kat);
+      if (f.sort && $('f-sort').querySelector('option[value="' + cistId(f.sort) + '"]')) $('f-sort').value = f.sort;
+    } catch (e) { /* bez lokalnog cuvanja */ }
+    prikaziPregled();
+  }
+  start();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,418 @@
+[
+ {
+  "naziv": "PaperAge",
+  "adresa": "https://www.paperage.com/",
+  "oblast": "cene",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Naslovna lista sa datumima i celi clanci citljivi; najbolji izvor za najave poskupljenja papira i celuloze."
+ },
+ {
+  "naziv": "PaperFIRST",
+  "adresa": "https://www.paperfirst.info/category/paper/",
+  "oblast": "cene",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Lista bez datuma, ali clanci imaju datum i ceo tekst; dobar za Evropu i Francusku."
+ },
+ {
+  "naziv": "PrintIndustry.news",
+  "adresa": "https://www.printindustry.news/",
+  "oblast": "trziste",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Francuski portal na engleskom; naslovna bez datuma, clanci citljivi sa datumom. Ima zbirne preglede poskupljenja."
+ },
+ {
+  "naziv": "PapNews",
+  "adresa": "https://www.papnews.com/",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Lista sa datumima i celi clanci citljivi."
+ },
+ {
+  "naziv": "PULPAPERnews",
+  "adresa": "https://www.pulpapernews.com/en",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Clanci citljivi; na listi datum se vidi samo u delu adresa, pa ga treba uzeti iz samog clanka."
+ },
+ {
+  "naziv": "EUWID Pulp and Paper",
+  "adresa": "https://www.euwid-paper.com/news/",
+  "oblast": "cene",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Clanci iza pretplate - vide se naslov, datum i uvodni pasus. Lista vesti se ucitava samo do oko 26.10.2026 (dugme Load more nije dostupno)."
+ },
+ {
+  "naziv": "Fastmarkets (RISI) Insights",
+  "adresa": "https://www.fastmarkets.com/insights/category/forest-products/",
+  "oblast": "cene",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Javni clanci (Insights) citljivi u celini, ali su retki za Evropu i graficke papire; cenovne procene su iza pretplate."
+ },
+ {
+  "naziv": "Lesprom",
+  "adresa": "https://www.lesprom.com/en/news/",
+  "oblast": "kina",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Naslovi i datumi vidljivi, tekst iza pretplate Lesprom Plus (vidi se prva recenica)."
+ },
+ {
+  "naziv": "paper-world.com",
+  "adresa": "https://www.paper-world.com/en/news",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Lista bez datuma, clanci citljivi sa datumom; cesto prenosi EUWID."
+ },
+ {
+  "naziv": "Paper Advance",
+  "adresa": "https://www.paperadvance.com/news/international-news.html",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Lista vraca samo naslove bez datuma i adresa; izgleda neazurno."
+ },
+ {
+  "naziv": "print.de (Deutscher Drucker)",
+  "adresa": "https://www.print.de/",
+  "oblast": "trziste",
+  "jezik": "de",
+  "cita_se": "da",
+  "napomena": "Clanci citljivi sa datumom; naslovna ne prikazuje datume."
+ },
+ {
+  "naziv": "Druckspiegel",
+  "adresa": "https://www.druckspiegel.de/",
+  "oblast": "trziste",
+  "jezik": "de",
+  "cita_se": "da",
+  "napomena": "Clanci citljivi sa datumom; lista bez datuma."
+ },
+ {
+  "naziv": "Druckmarkt",
+  "adresa": "https://www.druckmarkt.com/",
+  "oblast": "trziste",
+  "jezik": "de",
+  "cita_se": "delimicno",
+  "napomena": "Naslovna prikazuje stare vesti (npr. Inapa iz 2024); aktuelan sadrzaj je u PDF izdanjima casopisa."
+ },
+ {
+  "naziv": "Printweek",
+  "adresa": "https://www.printweek.com/news/",
+  "oblast": "trziste",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Lista vraca samo naslove bez datuma i adresa, deo sadrzaja je zastareo; nije pouzdano za automatsko citanje."
+ },
+ {
+  "naziv": "Print Monthly",
+  "adresa": "https://www.printmonthly.co.uk/",
+  "oblast": "trziste",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Naslovna se cita, ali strana /news/ nije dostupna (robots.txt necitljiv); datumi cesto nedostaju."
+ },
+ {
+  "naziv": "Print Business",
+  "adresa": "https://printbusiness.co.uk/",
+  "oblast": "trziste",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Clanci citljivi sa datumom; naslovna bez datuma."
+ },
+ {
+  "naziv": "WhatTheyThink",
+  "adresa": "https://whattheythink.com/news/",
+  "oblast": "trziste",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Sajt odbija automatski pristup (greska klijenta)."
+ },
+ {
+  "naziv": "Ink World Magazine",
+  "adresa": "https://www.inkworldmagazine.com/breaking-news/",
+  "oblast": "cene",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Sajt odbija automatski pristup (greska klijenta)."
+ },
+ {
+  "naziv": "Labels & Labeling",
+  "adresa": "https://www.labelsandlabeling.com/news",
+  "oblast": "trziste",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Vide se samo kratki opisi bez naslova, datuma i adresa."
+ },
+ {
+  "naziv": "Packaging Gateway",
+  "adresa": "https://www.packaging-gateway.com/news/",
+  "oblast": "trziste",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Lista bez datuma, clanci citljivi sa datumom."
+ },
+ {
+  "naziv": "Sappi - News",
+  "adresa": "https://www.sappi.com/en-gb/about-us/news-and-events",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Vide se samo naslovi saopstenja (ukljucujuci najave poskupljenja i doplatu za gorivo), bez datuma i adresa."
+ },
+ {
+  "naziv": "UPM - saopstenja",
+  "adresa": "https://www.upm.com/about-us/for-media/releases/",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Sajt odbija automatski pristup (greska klijenta)."
+ },
+ {
+  "naziv": "Stora Enso - Newsroom",
+  "adresa": "https://www.storaenso.com/en/newsroom",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Strana se ucitava bez liste vesti (sadrzaj se generise skriptom)."
+ },
+ {
+  "naziv": "Metsa Board - vesti",
+  "adresa": "https://www.metsagroup.com/metsaboard/news-and-publications/news/",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Sajt odbija automatski pristup (greska klijenta)."
+ },
+ {
+  "naziv": "Kodak - saopstenja",
+  "adresa": "https://www.kodak.com/en/company/page/press-releases/",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Sajt odbija automatski pristup (greska klijenta)."
+ },
+ {
+  "naziv": "ECO3 - vesti",
+  "adresa": "https://www.eco3.com/en/news",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Sajt odbija automatski pristup (greska klijenta)."
+ },
+ {
+  "naziv": "Fujifilm Europe - vesti",
+  "adresa": "https://www.fujifilm.com/uk/en/news",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Pojedinacna saopstenja citljiva (npr. poskupljenje ploca iz marta 2026. i prenos poslovanja ploca na Huangshan Jinruitai iz septembra 2026); lista vesti nije testirana."
+ },
+ {
+  "naziv": "Heidelberg - saopstenja",
+  "adresa": "https://www.heidelberg.com/global/en/about_heidelberg/press_relations/press_release/press_release_overview.jsp",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Sajt odbija automatski pristup; saopstenja se mogu citati preko agregatora (Media OutReach)."
+ },
+ {
+  "naziv": "Koenig & Bauer - vesti",
+  "adresa": "https://www.koenig-bauer.com/en/news/",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Vide se samo naslovi bez datuma i adresa."
+ },
+ {
+  "naziv": "hubergroup",
+  "adresa": "https://www.hubergroup.com/en/news",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Otvara se samo izbor zemlje, bez vesti."
+ },
+ {
+  "naziv": "Sun Chemical - saopstenja",
+  "adresa": "https://www.sunchemical.com/",
+  "oblast": "dobavljaci",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Stara saopstenja citljiva (2021, 2022); najava za januar 2027. nije pronadjena na sajtu, vec samo u pregledu PrintIndustry.news."
+ },
+ {
+  "naziv": "Drewry World Container Index",
+  "adresa": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+  "oblast": "kina",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Nedeljno azurirana strana (cetvrtkom) sa vozarinama Sangaj-Roterdam i Sangaj-Djenova; ista adresa svake nedelje."
+ },
+ {
+  "naziv": "Green Worldwide Shipping - Freight Market Update",
+  "adresa": "https://www.greenworldwide.com/freight-market-update-week-47-2026/",
+  "oblast": "kina",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Nedeljni pregled vozarina, Sueca i otkazanih polazaka; adresa sadrzi broj nedelje."
+ },
+ {
+  "naziv": "Hellenic Shipping News",
+  "adresa": "https://www.hellenicshippingnews.com/",
+  "oblast": "kina",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Prenosi Drewry i Container Report; citljivo, ali bez apsolutnih vrednosti vozarina."
+ },
+ {
+  "naziv": "Freightos FBX (preko container-news.com)",
+  "adresa": "https://container-news.com/",
+  "oblast": "kina",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Clanci citljivi, ali bez jasnog datuma; pronadjeni tekst je iz decembra 2025."
+ },
+ {
+  "naziv": "SunSirs (Kina, cene sirovina)",
+  "adresa": "https://www.sunsirs.com/",
+  "oblast": "kina",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Strana vraca samo naslov sajta i oznaku noindex - sadrzaj se ne isporucuje automatskom citacu."
+ },
+ {
+  "naziv": "Asia Paper Markets",
+  "adresa": "https://www.asiapapermarkets.com/",
+  "oblast": "kina",
+  "jezik": "en",
+  "cita_se": "ne",
+  "napomena": "Sajt je napusten - poslednje vesti su iz januara 2018."
+ },
+ {
+  "naziv": "SCI99",
+  "adresa": "https://www.sci99.com/",
+  "oblast": "kina",
+  "jezik": "zh",
+  "cita_se": "delimicno",
+  "napomena": "Naslovna citljiva na kineskom, ali bez clanaka o papiru; odeljak za papir je iza prijave."
+ },
+ {
+  "naziv": "Mysteel",
+  "adresa": "https://www.mysteel.net/",
+  "oblast": "kina",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Naslovna citljiva, ali bez vesti o papiru i celulozi i bez adresa clanaka."
+ },
+ {
+  "naziv": "Biznis.rs",
+  "adresa": "https://biznis.rs/tag/stamparija/",
+  "oblast": "region",
+  "jezik": "sr",
+  "cita_se": "da",
+  "napomena": "Clanci citljivi sa datumom; strana oznake stamparija radi, oznake ambalaza i papir vracaju gresku. Malo vesti o grafickoj industriji u poslednjih 45 dana."
+ },
+ {
+  "naziv": "eKapija",
+  "adresa": "https://www.ekapija.com/",
+  "oblast": "region",
+  "jezik": "sr",
+  "cita_se": "ne",
+  "napomena": "Sajt odbija automatski pristup (greska klijenta)."
+ },
+ {
+  "naziv": "Poslovni dnevnik",
+  "adresa": "https://www.poslovni.hr/",
+  "oblast": "region",
+  "jezik": "hr",
+  "cita_se": "ne",
+  "napomena": "Pristup sajtu je blokiran."
+ },
+ {
+  "naziv": "Ambalaza.hr",
+  "adresa": "https://www.ambalaza.hr/",
+  "oblast": "region",
+  "jezik": "hr",
+  "cita_se": "ne",
+  "napomena": "robots.txt nije dostupan, strana nije ucitana."
+ },
+ {
+  "naziv": "Graficar.rs",
+  "adresa": "https://www.graficar.rs/",
+  "oblast": "region",
+  "jezik": "sr",
+  "cita_se": "ne",
+  "napomena": "robots.txt nije dostupan ili adresa ne postoji."
+ },
+ {
+  "naziv": "Regprint",
+  "adresa": "https://www.regprint.com/",
+  "oblast": "region",
+  "jezik": "sr",
+  "cita_se": "ne",
+  "napomena": "Domen je parkiran, nema sadrzaja."
+ },
+ {
+  "naziv": "SeeNews",
+  "adresa": "https://seenews.com/news/",
+  "oblast": "region",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Vide se samo naslovi bez datuma i adresa; nista o papiru i stampi."
+ },
+ {
+  "naziv": "Delo.si (oznaka papirna industrija)",
+  "adresa": "https://www.delo.si/tag/papirna-industrija",
+  "oblast": "region",
+  "jezik": "sl",
+  "cita_se": "ne",
+  "napomena": "Preusmerava na stranu sa greskom."
+ },
+ {
+  "naziv": "EUR-Lex",
+  "adresa": "https://eur-lex.europa.eu/",
+  "oblast": "kina",
+  "jezik": "en",
+  "cita_se": "delimicno",
+  "napomena": "Neke uredbe citljive (npr. privremena kompenzatorna carina na termo papir iz Kine, avgust 2026), druge nedostupne zbog robots.txt."
+ },
+ {
+  "naziv": "ChemAnalyst",
+  "adresa": "https://www.chemanalyst.com/",
+  "oblast": "cene",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Citljivo; ima tekstove o BOPP i PET folijama, poslednji pronadjen je iz jula 2026."
+ },
+ {
+  "naziv": "IMARC Group - cene BOPP folije",
+  "adresa": "https://www.imarcgroup.com/news/bopp-film-price-index-q3-2026",
+  "oblast": "cene",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Kvartalni pregled cena BOPP folije po zemljama (Nemacka 2.842 USD/t u Q3 2026); objavljen 07.10.2026, pre trazenog perioda."
+ },
+ {
+  "naziv": "Euronext Live (Reuters)",
+  "adresa": "https://live.euronext.com/en/financial-news/",
+  "oblast": "cene",
+  "jezik": "en",
+  "cita_se": "da",
+  "napomena": "Kratke agencijske vesti o rezultatima kompanija (npr. Henkel) citljive u celini."
+ },
+ {
+  "naziv": "Alimarket Envase",
+  "adresa": "https://www.alimarket.es/envase/",
+  "oblast": "cene",
+  "jezik": "es",
+  "cita_se": "da",
+  "napomena": "Spanski portal; clanak o poskupljenjima papira citljiv, ali je iz februara 2026."
+ }
+]

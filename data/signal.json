@@ -1,0 +1,387 @@
+{
+ "datum": "2026-11-30",
+ "pocetak": "2026-11-30",
+ "pravilo": [
+  "Sirovina ili trosak (aluminijum, nafta, polipropilen, celuloza, gas, vozarine): rast od 5% i vise za 30 dana = 1 bod, 10% i vise = 2 boda; rast od 10% i vise za 90 dana = jos 1 bod.",
+  "Kurs EUR/USD: pad evra od 3% i vise za 30 dana = 1 bod, 5% i vise = 2 boda; pad od 5% i vise za 90 dana = jos 1 bod (sirovine se placaju u dolarima).",
+  "Najave poskupljenja proizvodjaca objavljene u poslednjih 45 dana: jedan proizvodjac = 2 boda, dva ili vise = 3 boda.",
+  "Najava koja vazi samo za trziste van Evrope (npr. SAD) se prikazuje u vestima, ali ne nosi bodove.",
+  "Zastoj u snabdevanju (zatvaranje ili kvar fabrike, strajk) u poslednjih 30 dana = 1 bod.",
+  "Zbir: 0-1 mirno, 2-3 pojacan rizik, 4 i vise poskupljenje verovatno.",
+  "Struja u Nemackoj i kurs EUR/CNY se prikazuju, ali ne nose bodove (serije nisu ujednacene ili je veza posredna).",
+  "Pokazatelj bez procitane ranije vrednosti ne nosi bodove. Signal je pokazatelj rizika, ne prognoza."
+ ],
+ "materijali": [
+  {
+   "id": "papir_premazni",
+   "naziv": "Papir premazni",
+   "nivo": 2,
+   "bodovi": 6,
+   "razlozi": [
+    "Gas TTF (Holandija, prvi mesec): -10.2% za 30 dana, +23.3% za 90 dana (1 b.)",
+    "Kurs EUR/USD: -1.9% za 30 dana, -5.5% za 90 dana (1 b.)",
+    "Najave poskupljenja: Cartiere del Garda +8-10% od 04.01.2027; Sappi Europe +10-12% od 01.01.2027; Sappi Europe +10-12% od 11.01.2027; Suzano +50 USD/t (3 b.)",
+    "Zastoj u snabdevanju: Sud naredio trenutni prestanak rada fabrike celuloze Fibre Excellence Saint-Gaudens (1 b.)"
+   ],
+   "znaci": "Poskupljenje je najavljeno ili vise pokazatelja raste; razmotri nabavku pre datuma stupanja na snagu."
+  },
+  {
+   "id": "papir_ofsetni",
+   "naziv": "Papir ofsetni",
+   "nivo": 2,
+   "bodovi": 6,
+   "razlozi": [
+    "Gas TTF (Holandija, prvi mesec): -10.2% za 30 dana, +23.3% za 90 dana (1 b.)",
+    "Kurs EUR/USD: -1.9% za 30 dana, -5.5% za 90 dana (1 b.)",
+    "Najave poskupljenja: Cartiere del Garda +8-10% od 04.01.2027; Sappi Europe +10-12% od 01.01.2027; Sappi Europe +10-12% od 11.01.2027; Suzano +50 USD/t (3 b.)",
+    "Zastoj u snabdevanju: Sud naredio trenutni prestanak rada fabrike celuloze Fibre Excellence Saint-Gaudens (1 b.)"
+   ],
+   "znaci": "Poskupljenje je najavljeno ili vise pokazatelja raste; razmotri nabavku pre datuma stupanja na snagu."
+  },
+  {
+   "id": "karton",
+   "naziv": "Karton",
+   "nivo": 2,
+   "bodovi": 5,
+   "razlozi": [
+    "Gas TTF (Holandija, prvi mesec): -10.2% za 30 dana, +23.3% za 90 dana (1 b.)",
+    "Kurs EUR/USD: -1.9% za 30 dana, -5.5% za 90 dana (1 b.)",
+    "Najave poskupljenja: Suzano +50 USD/t (2 b.)",
+    "Zastoj u snabdevanju: Sud naredio trenutni prestanak rada fabrike celuloze Fibre Excellence Saint-Gaudens; Metsa Board pregovara o privremenim otpustanjima u fabrikama BCTMP celuloze Joutseno i Kaskinen (1 b.)"
+   ],
+   "znaci": "Poskupljenje je najavljeno ili vise pokazatelja raste; razmotri nabavku pre datuma stupanja na snagu."
+  },
+  {
+   "id": "ploce",
+   "naziv": "Ofsetne ploce",
+   "nivo": 0,
+   "bodovi": 1,
+   "razlozi": [
+    "Kurs EUR/USD: -1.9% za 30 dana, -5.5% za 90 dana (1 b.)"
+   ],
+   "znaci": "Nema znakova skorog poskupljenja; nabavka po redovnom planu."
+  },
+  {
+   "id": "folije",
+   "naziv": "Folije za plastifikaciju",
+   "nivo": 0,
+   "bodovi": 0,
+   "razlozi": [
+    "Nijedan pokazatelj ne prelazi prag i nema najava u poslednjih 45 dana."
+   ],
+   "znaci": "Nema znakova skorog poskupljenja; nabavka po redovnom planu."
+  },
+  {
+   "id": "boje",
+   "naziv": "Boje i hemija",
+   "nivo": 1,
+   "bodovi": 2,
+   "razlozi": [
+    "Najave poskupljenja: Sun Chemical (iznos nije objavljen) od 01.01.2027 (2 b.)"
+   ],
+   "znaci": "Ulazni troskovi rastu ili ima pojedinacnih najava; proveri zalihe i trazi od dobavljaca potvrdu cena i rok vazenja."
+  },
+  {
+   "id": "lepak",
+   "naziv": "Lepak",
+   "nivo": 1,
+   "bodovi": 2,
+   "razlozi": [
+    "Najave poskupljenja: Sun Chemical (iznos nije objavljen) od 01.01.2027 (2 b.)"
+   ],
+   "znaci": "Ulazni troskovi rastu ili ima pojedinacnih najava; proveri zalihe i trazi od dobavljaca potvrdu cena i rok vazenja."
+  }
+ ],
+ "pokazatelji": [
+  {
+   "id": "aluminijum",
+   "naziv": "Aluminijum LME (3 meseca)",
+   "jedinica": "USD/t",
+   "vrednost": 2835.5,
+   "datum": "2026-11-27",
+   "izvor": "Westmetall (LME zvanicne cene)",
+   "link": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
+   "nap": "LME aluminijum, zvanicna cena za 3 meseca (3-month), dnevna tabela Westmetall - sve tri vrednosti procitane sa iste stranice. Cash-settlement sa iste tabele: 2983.00 (27.11), 3114.00 (30.10), 3222.00 (28.08). Sumnja: cash je krajem novembra neuobicajeno iznad 3M (backwardation ~150 USD, 24.11. cak 3120.50 prema 2789.00), zato je kao glavna uzeta 3M serija. Trading Economics za 27.11. navodi 2782.70 USD/t (zatvaranje, druga serija).",
+   "pre30": 3080.0,
+   "datum30": "2026-10-30",
+   "pre90": 3241.0,
+   "datum90": "2026-08-28",
+   "prom30": -7.9,
+   "prom90": -12.5,
+   "utice": [
+    "ploce"
+   ],
+   "obrnuto": false,
+   "racuna": true,
+   "bodovi": 0
+  },
+  {
+   "id": "nafta_brent",
+   "naziv": "Nafta Brent (fjucers, prvi mesec)",
+   "jedinica": "USD/bbl",
+   "vrednost": 91.86,
+   "datum": "2026-11-30",
+   "izvor": "Trading Economics (tekuca) / Yahoo Finance BZ=F (istorija)",
+   "link": "https://tradingeconomics.com/commodity/brent-crude-oil",
+   "nap": "ICE Brent fjucers prvog meseca. Tekuca vrednost sa Trading Economics (30.11, u toku dana; ista stranica u tabeli pokazuje 91.78). Istorija: Yahoo Finance BZ=F zatvaranje (https://finance.yahoo.com/quote/BZ=F/history/), ciji je poslednji red tek 25.11 (90.91, dupli red za taj datum). Mesanje dva izvora - mala odstupanja moguca. Kontrola: FRED DCOILBRENTEU (spot Dated Brent) 120.15 (30.10), 89.75 (28.08), 91.80 (24.11). Cena je naglo pala 02.11 (FRED 107.39), pa TE prikazuje mesecni pad od samo ~12%.",
+   "pre30": 117.64,
+   "datum30": "2026-10-30",
+   "pre90": 90.49,
+   "datum90": "2026-08-31",
+   "prom30": -21.9,
+   "prom90": 1.5,
+   "utice": [
+    "folije",
+    "boje",
+    "lepak"
+   ],
+   "obrnuto": false,
+   "racuna": true,
+   "bodovi": 0
+  },
+  {
+   "id": "polipropilen",
+   "naziv": "Polipropilen PP (Kina, fjucers DCE)",
+   "jedinica": "CNY/t",
+   "vrednost": 8813,
+   "datum": "2026-11-27",
+   "izvor": "Trading Economics",
+   "link": "https://tradingeconomics.com/commodity/polypropylene",
+   "nap": "Kina, polipropilen fjucers (Dalian DCE, CFD serija Trading Economics), CNY po toni - NIJE evropska cena. Istorijske vrednosti nisu nadjene na citljivoj stranici (investing.com tabela zastarela, SunSirs i CEIC se ne ucitavaju), zato null. Stranica navodi samo procente: -13.44% za mesec dana, +38.66% za godinu - nije preracunavano.",
+   "pre30": null,
+   "datum30": "",
+   "pre90": null,
+   "datum90": "",
+   "prom30": null,
+   "prom90": null,
+   "utice": [
+    "folije"
+   ],
+   "obrnuto": false,
+   "racuna": true,
+   "bodovi": 0
+  },
+  {
+   "id": "celuloza_nbsk",
+   "naziv": "Celuloza cetinarska (Kina, fjucers SHFE)",
+   "jedinica": "CNY/t",
+   "vrednost": 4706,
+   "datum": "2026-11-27",
+   "izvor": "Trading Economics",
+   "link": "https://tradingeconomics.com/commodity/kraft-pulp",
+   "nap": "Zamena za NBSK Evropa (Fastmarkets/PIX cene su iza pretplate): beljena cetinarska kraft celuloza, fjucers SHFE Sangaj (CFD serija Trading Economics), CNY/t. Istorija nije nadjena na citljivoj stranici - null. Stranica navodi +3.61% za mesec dana i +0.04% za godinu, nije preracunavano. Evropska referenca: SCA je 13.02.2026 objavila listu NBSK Evropa 1700 USD/t od marta 2026; novija objava nije nadjena.",
+   "pre30": null,
+   "datum30": "",
+   "pre90": null,
+   "datum90": "",
+   "prom30": null,
+   "prom90": null,
+   "utice": [
+    "papir_premazni",
+    "papir_ofsetni",
+    "karton"
+   ],
+   "obrnuto": false,
+   "racuna": true,
+   "bodovi": 0
+  },
+  {
+   "id": "celuloza_bhkp",
+   "naziv": "Celuloza eukaliptus BHKP (Evropa, lista Suzano)",
+   "jedinica": "USD/t",
+   "vrednost": 1410,
+   "datum": "2026-11-01",
+   "izvor": "Alimarket / Rio Times (objave Suzano)",
+   "link": "https://www.alimarket.es/envase/noticia/433556/suzano-incrementa-los-precios-de-su-celulosa-en-noviembre",
+   "nap": "Listovna (bruto, pre rabata) cena Suzano eukaliptus celuloze za Evropu, mesecna, iz vesti: novembar 2026 = 1410 USD/t (Alimarket, 03.11.2026), oktobar 2026 = 1360 USD/t (Rio Times 24.09.2026 i Alimarket). Nivo pre oktobarskog povecanja od 50 USD nije izricito naveden, zato pre90 null. Nije dnevna serija i nema stalne stranice - menja se samo kad proizvodjac objavi povecanje; pratiti vesti (PaperAge, Fastmarkets insights). Kina: oko 590-600 USD/t od oktobra (Rio Times).",
+   "pre30": 1360,
+   "datum30": "2026-10-01",
+   "pre90": null,
+   "datum90": "",
+   "prom30": 3.7,
+   "prom90": null,
+   "utice": [
+    "papir_premazni",
+    "papir_ofsetni",
+    "karton"
+   ],
+   "obrnuto": false,
+   "racuna": true,
+   "bodovi": 0
+  },
+  {
+   "id": "gas_ttf",
+   "naziv": "Gas TTF (Holandija, prvi mesec)",
+   "jedinica": "EUR/MWh",
+   "vrednost": 86.04,
+   "datum": "2026-11-30",
+   "izvor": "Trading Economics (tekuca) / S&P Global, Yahoo Finance (istorija)",
+   "link": "https://tradingeconomics.com/commodity/eu-natural-gas",
+   "nap": "Dutch TTF fjucers prvog meseca. Tekuca: Trading Economics 30.11. pre30: NIJE 30.10 nego Platts month-ahead TTF zatvaranje 27.10.2026 iz clanka S&P Global od 28.10 (drugi procenjivac, 3 dana ranije; 28.10 u toku dana 100.425, kraj oktobra iznad 100 prema GMK/AleaSoft) - koristiti oprezno. pre90: Yahoo Finance TTF=F zatvaranje 31.08 (Yahoo tabela staje na 21.10, pa nije pogodna za dnevno citanje). TE navodi mesecni pad ~9.3%.",
+   "pre30": 95.83,
+   "datum30": "2026-10-27",
+   "pre90": 69.809,
+   "datum90": "2026-08-31",
+   "prom30": -10.2,
+   "prom90": 23.3,
+   "utice": [
+    "papir_premazni",
+    "papir_ofsetni",
+    "karton"
+   ],
+   "obrnuto": false,
+   "racuna": true,
+   "bodovi": 1
+  },
+  {
+   "id": "struja_de",
+   "naziv": "Struja Nemacka (spot, bazna)",
+   "jedinica": "EUR/MWh",
+   "vrednost": 237.94,
+   "datum": "2026-11-27",
+   "izvor": "Trading Economics (tekuca) / GMK Center po podacima Ember (mesecni proseci)",
+   "link": "https://tradingeconomics.com/germany/electricity-price",
+   "nap": "PAZNJA - mesane serije: tekuca vrednost je dnevna spot cena (Trading Economics, 27.11), a pre30 i pre90 su MESECNI PROSECI day-ahead cene za oktobar 2026 (169.5) i avgust 2026 (126.1) prema Ember, preuzeto iz clanaka GMK Center (05.11 i 04.09.2026); septembar 145.4. Nije isti tip podatka, poredjenje samo orijentaciono. oenergetice.cz pokazuje neoznacen prosek 240.27 za period 30.10-30.11. TE navodi +45.54% za mesec dana.",
+   "pre30": 169.5,
+   "datum30": "2026-10-31",
+   "pre90": 126.1,
+   "datum90": "2026-08-31",
+   "prom30": 40.4,
+   "prom90": 88.7,
+   "utice": [
+    "papir_premazni",
+    "papir_ofsetni",
+    "karton"
+   ],
+   "obrnuto": false,
+   "racuna": false,
+   "bodovi": 0
+  },
+  {
+   "id": "eur_usd",
+   "naziv": "Kurs EUR/USD",
+   "jedinica": "USD za 1 EUR",
+   "vrednost": 1.0957,
+   "datum": "2026-11-27",
+   "izvor": "ECB referentni kurs",
+   "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+   "nap": "Zvanicni referentni kurs ECB (dnevni, oko 16h CET, radnim danima). Sve tri vrednosti sa iste stranice. Kurs za 30.11 jos nije bio objavljen u trenutku citanja.",
+   "pre30": 1.1172,
+   "datum30": "2026-10-30",
+   "pre90": 1.1596,
+   "datum90": "2026-08-31",
+   "prom30": -1.9,
+   "prom90": -5.5,
+   "utice": [
+    "papir_premazni",
+    "papir_ofsetni",
+    "karton",
+    "ploce"
+   ],
+   "obrnuto": true,
+   "racuna": true,
+   "bodovi": 1
+  },
+  {
+   "id": "eur_cny",
+   "naziv": "Kurs EUR/CNY",
+   "jedinica": "CNY za 1 EUR",
+   "vrednost": 7.2912,
+   "datum": "2026-11-27",
+   "izvor": "ECB referentni kurs",
+   "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-cny.en.html",
+   "nap": "Zvanicni referentni kurs ECB (dnevni, radnim danima). Sve tri vrednosti sa iste stranice. Kurs za 30.11 jos nije bio objavljen u trenutku citanja.",
+   "pre30": 7.4326,
+   "datum30": "2026-10-30",
+   "pre90": 7.7922,
+   "datum90": "2026-08-31",
+   "prom30": -1.9,
+   "prom90": -6.4,
+   "utice": [
+    "papir_premazni",
+    "papir_ofsetni",
+    "karton",
+    "folije"
+   ],
+   "obrnuto": true,
+   "racuna": false,
+   "bodovi": 0
+  },
+  {
+   "id": "kontejneri_kina_evropa",
+   "naziv": "Kontejnerski prevoz Sangaj-Roterdam (Drewry WCI)",
+   "jedinica": "USD/40ft",
+   "vrednost": 3485,
+   "datum": "2026-11-26",
+   "izvor": "Drewry World Container Index",
+   "link": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+   "nap": "Drewry WCI, ruta Sangaj-Roterdam, spot, USD po kontejneru od 40 stopa; nedeljna serija (izlazi cetvrtkom). Tekuca sa stranice Drewry (kompozit 4032). Istorija iz prenetih Drewry izvestaja: 29.10 FreshPlaza (kompozit 4429), 27.08 Daily Cargo News (kompozit 4473). Sangaj-Djenova 26.11: 4802.",
+   "pre30": 3686,
+   "datum30": "2026-10-29",
+   "pre90": 4287,
+   "datum90": "2026-08-27",
+   "prom30": -5.5,
+   "prom90": -18.7,
+   "utice": [
+    "papir_premazni",
+    "papir_ofsetni",
+    "karton",
+    "folije"
+   ],
+   "obrnuto": false,
+   "racuna": true,
+   "bodovi": 0
+  }
+ ],
+ "evidencija": [
+  {
+   "datum": "2026-11-30",
+   "materijal": "Papir premazni",
+   "nivo": 2,
+   "opis": "pocetno stanje: poskupljenje verovatno",
+   "ishod": ""
+  },
+  {
+   "datum": "2026-11-30",
+   "materijal": "Papir ofsetni",
+   "nivo": 2,
+   "opis": "pocetno stanje: poskupljenje verovatno",
+   "ishod": ""
+  },
+  {
+   "datum": "2026-11-30",
+   "materijal": "Karton",
+   "nivo": 2,
+   "opis": "pocetno stanje: poskupljenje verovatno",
+   "ishod": ""
+  },
+  {
+   "datum": "2026-11-30",
+   "materijal": "Ofsetne ploce",
+   "nivo": 0,
+   "opis": "pocetno stanje: mirno",
+   "ishod": ""
+  },
+  {
+   "datum": "2026-11-30",
+   "materijal": "Folije za plastifikaciju",
+   "nivo": 0,
+   "opis": "pocetno stanje: mirno",
+   "ishod": ""
+  },
+  {
+   "datum": "2026-11-30",
+   "materijal": "Boje i hemija",
+   "nivo": 1,
+   "opis": "pocetno stanje: pojacan rizik",
+   "ishod": ""
+  },
+  {
+   "datum": "2026-11-30",
+   "materijal": "Lepak",
+   "nivo": 1,
+   "opis": "pocetno stanje: pojacan rizik",
+   "ishod": ""
+  }
+ ]
+}

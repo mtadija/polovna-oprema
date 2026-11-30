@@ -1,0 +1,222 @@
+[
+ {
+  "id": "aluminijum",
+  "naziv": "Aluminijum LME (3 meseca)",
+  "jedinica": "USD/t",
+  "vrednost": 2835.5,
+  "datum": "2026-11-27",
+  "izvor": "Westmetall (LME zvanicne cene)",
+  "link": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
+  "nap": "LME aluminijum, zvanicna cena za 3 meseca (3-month), dnevna tabela Westmetall - sve tri vrednosti procitane sa iste stranice. Cash-settlement sa iste tabele: 2983.00 (27.11), 3114.00 (30.10), 3222.00 (28.08). Sumnja: cash je krajem novembra neuobicajeno iznad 3M (backwardation ~150 USD, 24.11. cak 3120.50 prema 2789.00), zato je kao glavna uzeta 3M serija. Trading Economics za 27.11. navodi 2782.70 USD/t (zatvaranje, druga serija).",
+  "istorija": [
+   [
+    "2026-08-28",
+    3241.0
+   ],
+   [
+    "2026-10-30",
+    3080.0
+   ],
+   [
+    "2026-11-27",
+    2835.5
+   ]
+  ]
+ },
+ {
+  "id": "nafta_brent",
+  "naziv": "Nafta Brent (fjucers, prvi mesec)",
+  "jedinica": "USD/bbl",
+  "vrednost": 91.86,
+  "datum": "2026-11-30",
+  "izvor": "Trading Economics (tekuca) / Yahoo Finance BZ=F (istorija)",
+  "link": "https://tradingeconomics.com/commodity/brent-crude-oil",
+  "nap": "ICE Brent fjucers prvog meseca. Tekuca vrednost sa Trading Economics (30.11, u toku dana; ista stranica u tabeli pokazuje 91.78). Istorija: Yahoo Finance BZ=F zatvaranje (https://finance.yahoo.com/quote/BZ=F/history/), ciji je poslednji red tek 25.11 (90.91, dupli red za taj datum). Mesanje dva izvora - mala odstupanja moguca. Kontrola: FRED DCOILBRENTEU (spot Dated Brent) 120.15 (30.10), 89.75 (28.08), 91.80 (24.11). Cena je naglo pala 02.11 (FRED 107.39), pa TE prikazuje mesecni pad od samo ~12%.",
+  "istorija": [
+   [
+    "2026-08-31",
+    90.49
+   ],
+   [
+    "2026-10-30",
+    117.64
+   ],
+   [
+    "2026-11-30",
+    91.86
+   ]
+  ]
+ },
+ {
+  "id": "polipropilen",
+  "naziv": "Polipropilen PP (Kina, fjucers DCE)",
+  "jedinica": "CNY/t",
+  "vrednost": 8813,
+  "datum": "2026-11-27",
+  "izvor": "Trading Economics",
+  "link": "https://tradingeconomics.com/commodity/polypropylene",
+  "nap": "Kina, polipropilen fjucers (Dalian DCE, CFD serija Trading Economics), CNY po toni - NIJE evropska cena. Istorijske vrednosti nisu nadjene na citljivoj stranici (investing.com tabela zastarela, SunSirs i CEIC se ne ucitavaju), zato null. Stranica navodi samo procente: -13.44% za mesec dana, +38.66% za godinu - nije preracunavano.",
+  "istorija": [
+   [
+    "2026-11-27",
+    8813
+   ]
+  ]
+ },
+ {
+  "id": "celuloza_nbsk",
+  "naziv": "Celuloza cetinarska (Kina, fjucers SHFE)",
+  "jedinica": "CNY/t",
+  "vrednost": 4706,
+  "datum": "2026-11-27",
+  "izvor": "Trading Economics",
+  "link": "https://tradingeconomics.com/commodity/kraft-pulp",
+  "nap": "Zamena za NBSK Evropa (Fastmarkets/PIX cene su iza pretplate): beljena cetinarska kraft celuloza, fjucers SHFE Sangaj (CFD serija Trading Economics), CNY/t. Istorija nije nadjena na citljivoj stranici - null. Stranica navodi +3.61% za mesec dana i +0.04% za godinu, nije preracunavano. Evropska referenca: SCA je 13.02.2026 objavila listu NBSK Evropa 1700 USD/t od marta 2026; novija objava nije nadjena.",
+  "istorija": [
+   [
+    "2026-11-27",
+    4706
+   ]
+  ]
+ },
+ {
+  "id": "celuloza_bhkp",
+  "naziv": "Celuloza eukaliptus BHKP (Evropa, lista Suzano)",
+  "jedinica": "USD/t",
+  "vrednost": 1410,
+  "datum": "2026-11-01",
+  "izvor": "Alimarket / Rio Times (objave Suzano)",
+  "link": "https://www.alimarket.es/envase/noticia/433556/suzano-incrementa-los-precios-de-su-celulosa-en-noviembre",
+  "nap": "Listovna (bruto, pre rabata) cena Suzano eukaliptus celuloze za Evropu, mesecna, iz vesti: novembar 2026 = 1410 USD/t (Alimarket, 03.11.2026), oktobar 2026 = 1360 USD/t (Rio Times 24.09.2026 i Alimarket). Nivo pre oktobarskog povecanja od 50 USD nije izricito naveden, zato pre90 null. Nije dnevna serija i nema stalne stranice - menja se samo kad proizvodjac objavi povecanje; pratiti vesti (PaperAge, Fastmarkets insights). Kina: oko 590-600 USD/t od oktobra (Rio Times).",
+  "istorija": [
+   [
+    "2026-10-01",
+    1360
+   ],
+   [
+    "2026-11-01",
+    1410
+   ]
+  ]
+ },
+ {
+  "id": "gas_ttf",
+  "naziv": "Gas TTF (Holandija, prvi mesec)",
+  "jedinica": "EUR/MWh",
+  "vrednost": 86.04,
+  "datum": "2026-11-30",
+  "izvor": "Trading Economics (tekuca) / S&P Global, Yahoo Finance (istorija)",
+  "link": "https://tradingeconomics.com/commodity/eu-natural-gas",
+  "nap": "Dutch TTF fjucers prvog meseca. Tekuca: Trading Economics 30.11. pre30: NIJE 30.10 nego Platts month-ahead TTF zatvaranje 27.10.2026 iz clanka S&P Global od 28.10 (drugi procenjivac, 3 dana ranije; 28.10 u toku dana 100.425, kraj oktobra iznad 100 prema GMK/AleaSoft) - koristiti oprezno. pre90: Yahoo Finance TTF=F zatvaranje 31.08 (Yahoo tabela staje na 21.10, pa nije pogodna za dnevno citanje). TE navodi mesecni pad ~9.3%.",
+  "istorija": [
+   [
+    "2026-08-31",
+    69.809
+   ],
+   [
+    "2026-10-27",
+    95.83
+   ],
+   [
+    "2026-11-30",
+    86.04
+   ]
+  ]
+ },
+ {
+  "id": "struja_de",
+  "naziv": "Struja Nemacka (spot, bazna)",
+  "jedinica": "EUR/MWh",
+  "vrednost": 237.94,
+  "datum": "2026-11-27",
+  "izvor": "Trading Economics (tekuca) / GMK Center po podacima Ember (mesecni proseci)",
+  "link": "https://tradingeconomics.com/germany/electricity-price",
+  "nap": "PAZNJA - mesane serije: tekuca vrednost je dnevna spot cena (Trading Economics, 27.11), a pre30 i pre90 su MESECNI PROSECI day-ahead cene za oktobar 2026 (169.5) i avgust 2026 (126.1) prema Ember, preuzeto iz clanaka GMK Center (05.11 i 04.09.2026); septembar 145.4. Nije isti tip podatka, poredjenje samo orijentaciono. oenergetice.cz pokazuje neoznacen prosek 240.27 za period 30.10-30.11. TE navodi +45.54% za mesec dana.",
+  "istorija": [
+   [
+    "2026-08-31",
+    126.1
+   ],
+   [
+    "2026-10-31",
+    169.5
+   ],
+   [
+    "2026-11-27",
+    237.94
+   ]
+  ]
+ },
+ {
+  "id": "eur_usd",
+  "naziv": "Kurs EUR/USD",
+  "jedinica": "USD za 1 EUR",
+  "vrednost": 1.0957,
+  "datum": "2026-11-27",
+  "izvor": "ECB referentni kurs",
+  "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
+  "nap": "Zvanicni referentni kurs ECB (dnevni, oko 16h CET, radnim danima). Sve tri vrednosti sa iste stranice. Kurs za 30.11 jos nije bio objavljen u trenutku citanja.",
+  "istorija": [
+   [
+    "2026-08-31",
+    1.1596
+   ],
+   [
+    "2026-10-30",
+    1.1172
+   ],
+   [
+    "2026-11-27",
+    1.0957
+   ]
+  ]
+ },
+ {
+  "id": "eur_cny",
+  "naziv": "Kurs EUR/CNY",
+  "jedinica": "CNY za 1 EUR",
+  "vrednost": 7.2912,
+  "datum": "2026-11-27",
+  "izvor": "ECB referentni kurs",
+  "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-cny.en.html",
+  "nap": "Zvanicni referentni kurs ECB (dnevni, radnim danima). Sve tri vrednosti sa iste stranice. Kurs za 30.11 jos nije bio objavljen u trenutku citanja.",
+  "istorija": [
+   [
+    "2026-08-31",
+    7.7922
+   ],
+   [
+    "2026-10-30",
+    7.4326
+   ],
+   [
+    "2026-11-27",
+    7.2912
+   ]
+  ]
+ },
+ {
+  "id": "kontejneri_kina_evropa",
+  "naziv": "Kontejnerski prevoz Sangaj-Roterdam (Drewry WCI)",
+  "jedinica": "USD/40ft",
+  "vrednost": 3485,
+  "datum": "2026-11-26",
+  "izvor": "Drewry World Container Index",
+  "link": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+  "nap": "Drewry WCI, ruta Sangaj-Roterdam, spot, USD po kontejneru od 40 stopa; nedeljna serija (izlazi cetvrtkom). Tekuca sa stranice Drewry (kompozit 4032). Istorija iz prenetih Drewry izvestaja: 29.10 FreshPlaza (kompozit 4429), 27.08 Daily Cargo News (kompozit 4473). Sangaj-Djenova 26.11: 4802.",
+  "istorija": [
+   [
+    "2026-08-27",
+    4287
+   ],
+   [
+    "2026-10-29",
+    3686
+   ],
+   [
+    "2026-11-26",
+    3485
+   ]
+  ]
+ }
+]

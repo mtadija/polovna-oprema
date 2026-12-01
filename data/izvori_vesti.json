@@ -45,7 +45,7 @@
   "oblast": "cene",
   "jezik": "en",
   "cita_se": "delimicno",
-  "napomena": "Clanci iza pretplate - vide se naslov, datum i uvodni pasus. Lista vesti se ucitava samo do oko 26.10.2026 (dugme Load more nije dostupno)."
+  "napomena": "Lista vesti se 01.12.2026 ucitava do tekuceg dana. Kratke vesti o najavama poskupljenja citljive su u celini; duzi clanci su iza pretplate (vide se naslov, datum i uvodni pasus)."
  },
  {
   "naziv": "Fastmarkets (RISI) Insights",
@@ -257,7 +257,7 @@
  },
  {
   "naziv": "Green Worldwide Shipping - Freight Market Update",
-  "adresa": "https://www.greenworldwide.com/freight-market-update-week-47-2026/",
+  "adresa": "https://www.greenworldwide.com/freight-market-update-week-48-2026/",
   "oblast": "kina",
   "jezik": "en",
   "cita_se": "da",

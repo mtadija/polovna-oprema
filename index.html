@@ -187,6 +187,7 @@ td.br { font-variant-numeric: tabular-nums; white-space: nowrap; }
       <a href="#tragovi" data-v="tragovi">Stecajevi i tragovi</a>
       <a href="#vesti" data-v="vesti">Vesti</a>
       <a href="#signal" data-v="signal">Signal poskupljenja</a>
+      <a href="#sajmovi" data-v="sajmovi">Sajmovi</a>
       <a href="#izvori" data-v="izvori">Izvori</a>
     </nav>
   </header>
@@ -238,6 +239,17 @@ td.br { font-variant-numeric: tabular-nums; white-space: nowrap; }
       <div id="signal-ostalo"></div>
     </section>
 
+    <section class="pregled" id="v-sajmovi" hidden>
+      <div class="filteri">
+        <div class="polje"><label for="sq">Pretraga sajmova</label><input type="search" id="sq" placeholder="naziv, grad, izlagac..." autocomplete="off"></div>
+        <div class="polje"><label for="s-reg">Region</label><select id="s-reg"><option value="">Svi</option><option value="kina">Kina</option><option value="evropa">Evropa</option><option value="srbija_region">Srbija i region</option><option value="azija">Azija (ostalo)</option><option value="bliski_istok">Bliski istok</option><option value="amerika">Amerika</option></select></div>
+        <div class="polje"><label for="s-obl">Oblast</label><select id="s-obl"><option value="">Sve</option><option value="ofset">Ofset</option><option value="digitalna">Digitalna stampa</option><option value="wide_format">Wide format</option><option value="dorada">Dorada</option><option value="ambalaza">Ambalaza</option><option value="etikete">Etikete</option><option value="papir">Papir</option></select></div>
+        <div class="kvacice"><label><input type="checkbox" id="s-top"> Samo vodeci sajmovi</label></div>
+      </div>
+      <p class="sazetak" id="sajmovi-sazetak"></p>
+      <div id="sajmovi-lista"></div>
+    </section>
+
     <section class="pregled" id="v-izvori" hidden>
       <p class="sazetak" id="izvori-uvod"></p>
       <div class="tabela-omot"><table id="izvori-tabela"></table></div>
@@ -252,7 +264,7 @@ td.br { font-variant-numeric: tabular-nums; white-space: nowrap; }
   'use strict';
   const KAT = {1: 'Stampa 8+ boja', 2: 'Brosirani povez', 3: 'Savijacice', 4: 'Papir - lageri', 5: 'Manja dorada'};
   const REG_RED = {srb: 0, region: 1, evropa: 2, nepoznato: 3, van: 4};
-  const PREGLEDI = ['oglasi', 'aukcije', 'tragovi', 'vesti', 'signal', 'izvori'];
+  const PREGLEDI = ['oglasi', 'aukcije', 'tragovi', 'vesti', 'signal', 'sajmovi', 'izvori'];
   const fmtIznos = function (n) { const c = Math.round(Number(n) * 100) / 100; const p = String(c).split('.'); return p[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (p[1] ? ',' + p[1] : ''); };
   const V_OBL = {cene: 'Cene i poskupljenja', dobavljaci: 'Proizvodjaci i dobavljaci', kina: 'Kina i Azija', trziste: 'Trziste i stamparije', region: 'Srbija i region'};
   const MAT = {papir_premazni: 'Papir premazni', papir_ofsetni: 'Papir ofsetni', karton: 'Karton', ploce: 'Ofsetne ploce', folije: 'Folije za plastifikaciju',
@@ -264,7 +276,7 @@ td.br { font-variant-numeric: tabular-nums; white-space: nowrap; }
     4: ['Papir u tabacima', 'Papir u rolnama', 'Karton u tabacima', 'Mesoviti lotovi']
   };
 
-  const S = {vesti: [], signal: null, izvoriVesti: [], vobl: '', oglasi: [], tragovi: [], meta: {}, otvoreno: {}, kat: 0, pregled: 'oglasi', ucitano: false};
+  const S = {sajmovi: [], sajVeze: false, vesti: [], signal: null, izvoriVesti: [], vobl: '', oglasi: [], tragovi: [], meta: {}, otvoreno: {}, kat: 0, pregled: 'oglasi', ucitano: false};
 
   const $ = function (id) { return document.getElementById(id); };
   const esc = function (s) {
@@ -491,6 +503,59 @@ td.br { font-variant-numeric: tabular-nums; white-space: nowrap; }
     $('signal-ostalo').innerHTML = h;
   }
 
+  function crtajSajmove() {
+    const OBL = {ofset: 'Ofset', digitalna: 'Digitalna', wide_format: 'Wide format', dorada: 'Dorada', ambalaza: 'Ambalaza', etikete: 'Etikete', papir: 'Papir'};
+    const ZN = {3: 'vodeci sajam', 2: 'vazan sajam', 1: 'manji sajam'};
+    if (!S.sajVeze) {
+      S.sajVeze = true; let sat = null;
+      $('sq').addEventListener('input', function () { clearTimeout(sat); sat = setTimeout(crtajSajmove, 180); });
+      ['s-reg', 's-obl', 's-top'].forEach(function (id) { $(id).addEventListener('change', crtajSajmove); });
+    }
+    const dn = danas();
+    const sve = S.sajmovi.filter(function (s) { return !(s.kraj || s.pocetak) || (s.kraj || s.pocetak) >= dn; });
+    const reg = $('s-reg').value, obl = $('s-obl').value, top = $('s-top').checked;
+    const q = $('sq').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const vid = sve.filter(function (s) {
+      if (reg && s.region !== reg) return false;
+      if (obl && (s.oblasti || []).indexOf(obl) < 0) return false;
+      if (top && Number(s.znacaj) !== 3) return false;
+      if (q.length) {
+        const x = (s.naziv + ' ' + s.grad + ' ' + s.zemlja + ' ' + (s.mesto || '') + ' ' + (s.opis || '') + ' ' + (s.izlagaci || []).join(' ')).toLowerCase();
+        for (let i = 0; i < q.length; i++) if (x.indexOf(q[i]) < 0) return false;
+      }
+      return true;
+    }).sort(function (a, b) { return (a.pocetak || '9') < (b.pocetak || '9') ? -1 : (a.pocetak || '9') > (b.pocetak || '9') ? 1 : (b.znacaj || 0) - (a.znacaj || 0); });
+    const prov = S.sajmovi.reduce(function (m, s) { return s.provereno && s.provereno > m ? s.provereno : m; }, '');
+    $('sajmovi-sazetak').innerHTML = sve.length ? 'Prikazano <b>' + vid.length + '</b> od <b>' + sve.length + '</b> sajmova' + (prov ? '; podaci provereni <b>' + fmtD(prov) + '</b>' : '') +
+      '. Termini i izlagaci su prepisani sa sajtova sajmova; pre kupovine karata potvrdi termin na sajtu sajma.' : '';
+    const termin = function (s) {
+      if (!s.pocetak) return '<span class="oz oz-upoz">termin nije objavljen</span>';
+      let h = '<b>' + esc(fmtD(s.pocetak)) + (s.kraj && s.kraj !== s.pocetak ? ' - ' + esc(fmtD(s.kraj)) : '') + '</b>';
+      const n = brDana(s.pocetak);
+      h += ' <span class="oz ' + (n <= 30 ? 'oz-hitno' : n <= 90 ? 'oz-upoz' : '') + '">' + (n <= 0 ? 'u toku' : n === 1 ? 'sutra' : n < 60 ? 'za ' + n + ' dana' : 'za ' + Math.round(n / 30.4) + ' mes.') + '</span>';
+      return h;
+    };
+    const kartica = function (s) {
+      const u = sigLink(s.link); const z = Number(s.znacaj) || 1;
+      const br = [s.br_izlagaca ? fmtIznos(s.br_izlagaca) + ' izlagaca' : '', s.br_posetilaca ? fmtIznos(s.br_posetilaca) + ' posetilaca' : ''].filter(Boolean).join(', ');
+      return '<article class="trag"' + (z === 3 ? ' style="border-left-color:var(--accent)"' : '') + '><h3>' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(s.naziv) + '</a>' : esc(s.naziv)) + '</h3>' +
+        '<p>' + termin(s) + '</p>' +
+        '<p class="sitno">' + esc([s.grad, s.zemlja].filter(Boolean).join(', ')) + (s.mesto ? ' - ' + esc(s.mesto) : '') + '</p>' +
+        '<p><span class="oz' + (z === 3 ? ' oz-novo' : '') + '">' + ZN[z] + '</span> ' + (s.oblasti || []).map(function (o) { return '<span class="oz">' + esc(OBL[o] || o) + '</span>'; }).join(' ') + '</p>' +
+        (s.termin_nap ? '<p class="nap">' + esc(s.termin_nap) + '</p>' : '') +
+        '<p>' + esc(s.opis || '') + '</p>' +
+        '<p><span class="et">Glavni izlagaci</span>' + ((s.izlagaci || []).length ? esc(s.izlagaci.join(', ')) : 'lista jos nije objavljena') + (s.izlagaci_nap ? '<span class="nap" style="display:block">' + esc(s.izlagaci_nap) + '</span>' : '') + '</p>' +
+        (br ? '<p><span class="et">Velicina' + (s.brojke_izdanje ? ' (izdanje ' + esc(s.brojke_izdanje) + ')' : '') + '</span>' + esc(br) + '</p>' : '') +
+        '<p><span class="et">Ulaznice i registracija</span>' + esc(s.ulaznice || 'nije objavljeno') + '</p>' +
+        '<p class="sitno">' + esc(s.ritam || '') + (s.izvor_nap ? (s.ritam ? '; ' : '') + esc(s.izvor_nap) : '') + '</p></article>';
+    };
+    const grupe = {}; const red = [];
+    vid.forEach(function (s) { const k = s.pocetak ? s.pocetak.slice(0, 4) : 'Termin jos nije objavljen'; if (!grupe[k]) { grupe[k] = []; red.push(k); } grupe[k].push(s); });
+    $('sajmovi-lista').innerHTML = red.map(function (k) {
+      return '<section class="grupa"><h2>' + esc(k) + '<span>' + grupe[k].length + '</span></h2><div class="tragovi">' + grupe[k].map(kartica).join('') + '</div></section>';
+    }).join('') || '<p class="prazno">' + (sve.length ? 'Nijedan sajam ne prolazi izabrane filtere.' : 'Kalendar sajmova jos nije ucitan za ovaj prikaz.') + '</p>';
+  }
+
   function crtajSve() {
     if (!S.ucitano) return;
     if (S.pregled === 'oglasi') crtajOglase();
@@ -498,6 +563,7 @@ td.br { font-variant-numeric: tabular-nums; white-space: nowrap; }
     else if (S.pregled === 'tragovi') crtajTragove();
     else if (S.pregled === 'vesti') crtajVesti();
     else if (S.pregled === 'signal') crtajSignal();
+    else if (S.pregled === 'sajmovi') crtajSajmove();
     else crtajIzvore();
   }
 
@@ -561,6 +627,7 @@ td.br { font-variant-numeric: tabular-nums; white-space: nowrap; }
     const opc = function (put, prazno) { return fajl(put).catch(function () { return prazno; }); };
     const dod = await Promise.all([opc('data/vesti.json', []), opc('data/signal.json', null), opc('data/izvori_vesti.json', [])]);
     S.vesti = Array.isArray(dod[0]) ? dod[0] : []; S.signal = dod[1] && dod[1].materijali ? dod[1] : null; S.izvoriVesti = Array.isArray(dod[2]) ? dod[2] : [];
+    S.sajmovi = await opc('data/sajmovi.json', []); if (!Array.isArray(S.sajmovi)) S.sajmovi = [];
     S.ucitano = true;
     $('stanje').textContent = 'Stanje na dan ' + fmtD(S.meta.datum) + '. Osvezava se svakog dana ujutru.';
     const izvori = {}; S.oglasi.forEach(function (o) { izvori[o.izvor] = (izvori[o.izvor] || 0) + 1; });

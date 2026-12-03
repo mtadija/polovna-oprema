@@ -1,45 +1,45 @@
 {
- "datum": "2026-12-02",
+ "datum": "2026-12-03",
  "pocetak": "2026-11-23",
- "prethodni": "2026-12-01",
+ "prethodni": "2026-12-02",
  "sledece": "svakog dana",
  "zig": {
-  "px": 458323,
-  "ms": 23409292,
-  "kp": 197800376,
+  "px": 458387,
+  "ms": 23416217,
+  "kp": 197822209,
   "halo": 5425647931009
  },
  "rezime": {
-  "novi": 17,
+  "novi": 11,
   "nestali": 1,
-  "promene_cene": 3,
+  "promene_cene": 4,
   "vraceni": 0,
   "obrisani": 0,
-  "aktivnih": 415
+  "aktivnih": 425
  },
  "pokrivenost": [
   {
    "izvor": "pressXchange",
    "adresa": "https://www.pressxchange.com/en/search/group/2/press/cat/4/sheet-fed/",
    "vrsta": "specijalizovani oglasnik",
-   "pregledano": "Sheet Fed: sve 23 strane (567 oglasa). Perfect Binders: svih 7 strana (159). Folding Machines: svih 14 strana (340). Kalendar aukcija. Pregled 02.12.",
-   "rezultat": "6 oglasa novijih od vodenog ziga, uneta 2: Heidelberg XL 106-8-P (2017, Nemacka, 212 mil. otisaka, isporuka 04.2027, cena na upit) i binder Horizon BQ-270 (Velika Britanija, godiste nije navedeno). Nisu uneti: Horizon BQ-500 EVA + GF-500 (Izrael - van Evrope) i masine sa 1, 2 i 6 boja. Pet postojecih oglasa nije u listama kategorija, ali njihove strane rade (SM 102-8P 2010 Kina, XL 106 8P LX 2014, Kolbus KM 600 2016, Bolero B8 2005 Belgija, Stahlfolder KH 82P 2019 Velika Britanija) - ostaju aktivni. Kalendar aukcija: istih 5 aukcija, krajevi 08-11.12.",
+   "pregledano": "Sheet Fed: sve 23 strane (564 oglasa). Perfect Binders: svih 7 strana (159). Folding Machines: svih 14 strana (339). Kalendar aukcija. Pregled 03.12.",
+   "rezultat": "9 oglasa novijih od vodenog ziga, uneta 2: Heidelberg SM 102-10-P (2006, Evropa, cena na upit) i savijacica Stahlfolder TH 82/864 (2012, Evropa). Nisu uneti: masine sa 4, 5, 6 i 7 boja i Nordson Durapail (topilica lepka). Sest postojecih oglasa nije u listama kategorija, ali njihove strane rade (SM 102-8P 2010 Kina, XL 106 8P LX 2014, Komori GL 840 P 2016 Italija - nov na ovom spisku, Kolbus KM 600 2016, Bolero B8 2005 Belgija, Stahlfolder KH 82P 2019 Velika Britanija) - ostaju aktivni; na vise tih strana opis prodavca sada navodi drugu masinu ili godiste nego naslov. Kalendar aukcija: istih 5 aukcija.",
    "pristup": "pregledac"
   },
   {
    "izvor": "Machineseeker",
    "adresa": "https://www.machineseeker.com/Printing-machinery/ci-16",
    "vrsta": "oglasnik",
-   "pregledano": "8 boja (ci-839): svih 12 oglasa; 10 boja (ci-1196): 1 oglas. Perfect binder (ci-1352): sve 4 strane (brojac 85). Folders (ci-1261): svih 8 strana (brojac 316; 9. strana vraca 404). Cutting, Saddle stitchers, Laminating, Collecting, Paper drills, Grooving/perforating: prve dve strane; Pile turner: svih 16. Svaki postojeci oglas koga nema u listama otvoren je pojedinacno (9), kao i 5 oglasa sa cenom.",
-   "rezultat": "20 oglasa novijih od vodenog ziga, uneto 15: KBA Rapida 106-8+LV (2015, Schijndel, 322 mil. otisaka); binderi Horizon BQ-500 EVA Ice (2021) i BQ-500 EVA + GF-500 (2025), oba Wakefield, i Ordibel Super MX (Emskirchen, ponovo postavljen); savijacice Stahlfolder KH 78/82 4KZ (2016) i 4KTL (2008) iz Schijndela, KH 78-4KTLL (2006), KD 78-4-KZ (1999) i Ti 52/4 (2003) iz Emskirchena; klamerice Muller Martini Bravo Plus Amrys (2007, Emskirchen) i 321 (1995, Italija - opis u oglasu ne odgovara masini); laminator Hunkeler K 1000, noz Wohlenberg 92 MCS2-TV (1988), sabirna Horizon VAC 100a (2008) - Emskirchen; okretac paleta Roeger VB70 (1987, Oelde). Sve cene na upit. Nisu uneti: pokretni nozevi za savijanje (Heidelberg VFZ 52.D, MBO Z2), transporter otpada, krstasti slagac i jedinica za srednji rez (delovi bez masine). Nestao 1 (strana vraca 404): stari oglas Ordibel Super MX iz Emskirchena, zamenjen novim. Ostalih 8 oglasa kojih nema u listama imaju zivu stranu. Cene 5 oglasa sa cenom iste.",
+   "pregledano": "8 boja (ci-839): svih 12 oglasa; 10 boja (ci-1196): 1 oglas. Perfect binder (ci-1352): sve 4 strane (84 oglasa). Folders (ci-1261): svih 8 strana (9. strana vraca 404). Cutting, Saddle stitchers, Laminating, Collecting, Paper drills, Grooving/perforating: prve dve strane; Pile turner: svih 16. Svaki postojeci oglas koga nema u listama otvoren je pojedinacno (10), kao i 5 oglasa sa cenom.",
+   "rezultat": "3 oglasa novija od vodenog ziga, uneta sva 3: Heidelberg XL 75-8-P-L LE UV (2014, B2, Henstedt-Ulzburg, oko 131 mil. otisaka), savijacica Stahlfolder TH 82/864 (2012, Schijndel) i noz Baumann-Wohlenberg 132 ASE Cutting Line (2020, Wakefield). Sve cene na upit. Nestao 1 (strana vraca 410, 'The listing is no longer available'): binder Sulby Auto Minabinda MKIII (Volkach). Ostalih 9 oglasa kojih nema u listama imaju zivu stranu. Cene 5 oglasa sa cenom iste.",
    "pristup": "pregledac (umesto direktnog citanja)"
   },
   {
    "izvor": "KupujemProdajem",
    "adresa": "https://www.kupujemprodajem.com/industrijska-oprema/masine-grafika/grupa/37/491/1",
    "vrsta": "domaci oglasnik",
-   "pregledano": "Grupa Masine | Grafika: 1.470 oglasa na 49 strana (sajt ne prikazuje vise od 49 strana, pa najstariji oglasi grupe nisu u pregledu). Otvorena strana 1 postojeceg oglasa koji nije u listi.",
-   "rezultat": "16 oglasa novijih od vodenog ziga, nijedan za listu (sublimacija, DTF, termo prese, kateri, sito, kancelarijski laminator A4 i noz A3). Svi postojeci oglasi stoje, cene iste; noz Kraus 72 (Leskovac, 650 EUR) nije u listi grupe, ali strana radi.",
+   "pregledano": "Grupa Masine | Grafika: 1.486 oglasa (sajt ne prikazuje vise od 49 strana, pa najstariji oglasi grupe nisu u pregledu). Otvorena strana 1 postojeceg oglasa koji nije u listi.",
+   "rezultat": "4 oglasa novija od vodenog ziga, nijedan za listu (kopir ram za ploce, vinil ploter, ploteri, GTO 46 sa 4 boje). Svi postojeci oglasi stoje, cene iste; noz Kraus 72 (650 EUR) nije u listi grupe, ali strana radi.",
    "pristup": "pregledac"
   },
   {
@@ -54,24 +54,24 @@
    "izvor": "Troostwijk Auctions",
    "adresa": "https://www.troostwijkauctions.com/en/c/more-industrial-categories/graphical-machines/4c437751-8d01-46c1-891f-b24cd79a2f26",
    "vrsta": "aukcije",
-   "pregledano": "Kategorije Graphical machines (2 strane, 51 lot) i Stock graphic industry (1 strana, 37 lotova); status, ponuda i rok procitani za svih 11 postojecih lotova i 2 dodatna (Jagenberg Vari-Roll, lot 'Graphic finishing machines').",
-   "rezultat": "Novih lotova za listu nema (nisu uneti: mesoviti lotovi papira i folije u Dilsen-Stokkem, kancelarijski laminatori i nozevi, aplikator lepka). Nijedan lot nije zatvoren. Stecaj Cadam (Mortsel): stranica sada daje zatvaranje od 03.12. u 14:00 (u prethodnom prolazu upisano 17.12); noz Schneider Senator 137H dobio prvu ponudu, 2.600 EUR; rolne papira bez ponude. Dilsen-Stokkem (zatvaranje od 14.12. u 15:00): Polar 76 EM 130 EUR, linija C.P. Bourg 110 EUR, ostala 3 lota bez ponude. Lot papira A4 u Helmondu: 100 EUR, zatvaranje od 03.12. u 19:00. Bez ponude i bez promene roka: Krifft 08.12, Schimanek 10.12, Citoborma 16.12.",
+   "pregledano": "Kategorije Graphical machines (2 strane, 82 lota) i Stock graphic industry (1 strana, 43 lota); status, ponuda i rok procitani za svih 11 postojecih lotova, Jagenberg Vari-Roll i 11 novih kandidata. Stanje oko 09:00.",
+   "rezultat": "Uneto 6 novih lotova. Stecaj Repro Baarn (Hedel, Holandija; otvaranje 03.12. u 16:00, zatvaranje od 15.12. u 19:00): noz Polar Mohr 66 (2002, pocetna 500 EUR), klamerica Plockmatic BM200 (100 EUR), busilica Citoborma 180 (50 EUR). Aukcija 'Printing and packaging technology' (Euskirchen, Nemacka; zatvaranje od 21.12. u 14:00): binder C.P. Bourg BB3002 EVA (pocetna 4.500 EUR), busilica Uchida sa 4 glave (250 EUR), savijacica MES66 L iz 1980 (300 EUR). Nisu uneti: rucna bigerica KSL 435, mala savijacica Faltex, rucna presa za lepljenje, kancelarijski laminatori i nozevi, oprema za kovertiranje i beskonacnu stampu (Euskirchen), makaze za lim, mesoviti lotovi papira. Nijedan postojeci lot nije zatvoren. Nove ponude: noz Schneider Senator 137H 2.700 EUR (zatvaranje od 03.12. u 14:00), papir A4 u Helmondu 140 EUR (zatvaranje od 03.12. u 19:00), Polar 76 EM 150 EUR, linija C.P. Bourg 120 EUR. Bez ponude i bez promene roka: rolne papira Cadam, Krifft 08.12, Schimanek 10.12, Citoborma 280 B 16.12, tri lota u Dilsen-Stokkem 14.12.",
    "pristup": "pregledac"
   },
   {
    "izvor": "Industrial Discount",
    "adresa": "https://www.industrialdiscount.it/tipografia/",
    "vrsta": "aukcije iz stecaja, Italija",
-   "pregledano": "Kategorija Tipografia: 5 aukcija; cena i rok procitani sa strane svakog od 4 postojeca lota.",
-   "rezultat": "isti lotovi; minimalne ponude iste (5.625, 2.250, 1.575 i 735 EUR), nadmetanje 10.12. od 10:00 do 12:00. Nova aukcija 10428 (kartonaza: lepilica kutija Vega Polaris 90, stance Wupa) nije za listu.",
+   "pregledano": "Kategorija Tipografia: 4 aukcije; cena i rok procitani sa strane svakog od 4 postojeca lota.",
+   "rezultat": "isti lotovi; minimalne ponude iste (5.625, 2.250, 1.575 i 735 EUR), ponude do 09.12. u 12:00. Novih lotova za listu nema.",
    "pristup": "pregledac"
   },
   {
    "izvor": "NetBid",
    "adresa": "https://www.netbid.com/en/positions/printing-paper",
    "vrsta": "aukcije, Nemacka",
-   "pregledano": "Kategorija Print & Paper: 5 pozicija.",
-   "rezultat": "istih 5 pozicija, nista od interesa (sito stampa, 3D stampaci)",
+   "pregledano": "Kategorija Print & Paper: 4 pozicije.",
+   "rezultat": "nista od interesa (sito stampa, 3D stampac)",
    "pristup": "pregledac"
   },
   {
@@ -94,8 +94,8 @@
    "izvor": "PaperIndex",
    "adresa": "https://www.paperindex.com/product-listings/woodfree-paper-stock-lots/19472/22",
    "vrsta": "berza papira",
-   "pregledano": "Woodfree Paper Stock Lots: sva 4 oglasa (1 strana); otvorene strane oba postojeca lota. Filter western-europe nije posebno otvaran.",
-   "rezultat": "oba postojeca lota (Schermbeck, Nemacka) jos su u listi, cene iste (350 USD/t FOB; 550 EUR/t EXW). Uz lot u rolnama (76555) na strani stoji da prodavac ne prima nove upite. Preostala 2 oglasa nisu za listu (isti kao u prethodnom prolazu).",
+   "pregledano": "Woodfree Paper Stock Lots: sva 4 oglasa (1 strana); otvorene strane oba postojeca lota. Adresa filtera western-europe vraca 404.",
+   "rezultat": "oba postojeca lota (Schermbeck, Nemacka) jos su u listi, cene iste (350 USD/t FOB; 550 EUR/t EXW). Uz lot u rolnama (76555) i dalje stoji da prodavac ne prima nove upite. Preostala 2 oglasa nisu za listu (isti kao ranije).",
    "pristup": "pregledac"
   },
   {
@@ -111,7 +111,7 @@
    "adresa": "-",
    "vrsta": "vesti o stecajevima",
    "pregledano": "5 upita (nemacki, holandski, italijanski, francuski, hrvatski/srpski) za decembar 2026.",
-   "rezultat": "nema novih tragova; svi pogoci su poznati slucajevi ili stari clanci (npr. Ebner & Spiegel / CPI Ulm iz aprila 2025).",
+   "rezultat": "pretraga nije dala nove slucajeve (svi pogoci su poznati tragovi ili stari clanci). Dva nova traga dosla su sa Troostwijk-a: stecaj Repro Baarn (Holandija) i aukcija u Euskirchenu.",
    "pristup": "pretraga"
   },
   {

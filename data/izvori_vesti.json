@@ -414,5 +414,13 @@
   "jezik": "es",
   "cita_se": "da",
   "napomena": "Spanski portal; clanak o poskupljenjima papira citljiv, ali je iz februara 2026."
+ },
+ {
+  "naziv": "InfoMoney",
+  "adresa": "https://www.infomoney.com.br/mercados/",
+  "oblast": "cene",
+  "jezik": "pt",
+  "cita_se": "da",
+  "napomena": "Brazilski poslovni portal; clanak o decembarskom poskupljenju Suzano celuloze citljiv u celini (03.12.2026). Koristan za mesecne najave cena celuloze BHKP."
  }
 ]

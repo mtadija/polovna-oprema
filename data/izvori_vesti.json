@@ -41,11 +41,11 @@
  },
  {
   "naziv": "EUWID Pulp and Paper",
-  "adresa": "https://www.euwid-paper.com/news/",
+  "adresa": "https://www.euwid-paper.com/archive/",
   "oblast": "cene",
   "jezik": "en",
   "cita_se": "delimicno",
-  "napomena": "Lista vesti se 01.12.2026 ucitava do tekuceg dana. Kratke vesti o najavama poskupljenja citljive su u celini; duzi clanci su iza pretplate (vide se naslov, datum i uvodni pasus)."
+  "napomena": "Od 07.12.2026 cita se arhiva (/archive/, 30 vesti sa datumima); strana /news/ je tog dana vratila zastarelu kopiju. Kratke vesti o najavama poskupljenja citljive su u celini; duzi clanci su iza pretplate (vide se naslov, datum i uvodni pasus)."
  },
  {
   "naziv": "Fastmarkets (RISI) Insights",
@@ -225,11 +225,11 @@
  },
  {
   "naziv": "Koenig & Bauer - vesti",
-  "adresa": "https://www.koenig-bauer.com/en/news/",
+  "adresa": "https://www.koenig-bauer.com/",
   "oblast": "dobavljaci",
   "jezik": "en",
-  "cita_se": "delimicno",
-  "napomena": "Vide se samo naslovi bez datuma i adresa."
+  "cita_se": "da",
+  "napomena": "Naslovna prikazuje pet najnovijih saopstenja sa datumima i adresama (provereno 07.12.2026); strana /en/news/ daje samo naslove."
  },
  {
   "naziv": "hubergroup",
@@ -241,11 +241,11 @@
  },
  {
   "naziv": "Sun Chemical - saopstenja",
-  "adresa": "https://www.sunchemical.com/",
+  "adresa": "https://www.sunchemical.com/categories/news-and-events/",
   "oblast": "dobavljaci",
   "jezik": "en",
-  "cita_se": "delimicno",
-  "napomena": "Stara saopstenja citljiva (2021, 2022); najava za januar 2027. nije pronadjena na sajtu, vec samo u pregledu PrintIndustry.news."
+  "cita_se": "da",
+  "napomena": "Lista saopstenja sa datumima citljiva (provereno 07.12.2026); najava poskupljenja od 23.11.2026 je na samom sajtu."
  },
  {
   "naziv": "Drewry World Container Index",

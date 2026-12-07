@@ -4,7 +4,7 @@
   "naziv": "Gulf Print & Pack 2027",
   "pocetak": "2027-01-12",
   "kraj": "2027-01-14",
-  "termin_nap": "Izvori se ne slazu: Labels & Labeling navodi 15. izdanje 12-14.01.2027, a ranije saopstenje (mart 2026) navodilo je 28-30.09.2026 za isto 15. izdanje. Zvanicni sajt je vratio zastarelu stranicu (2024). Obavezno potvrditi pre kupovine karata.",
+  "termin_nap": "Zvanicni sajt (pocetna stranica i FAQ) potvrdjuje 15. izdanje 12-14.01.2027; sajam je pomeren sa ranije najavljenog termina 28-30.09.2026, a postojece registracije i ulaznice automatski se prenose na novi termin.",
   "grad": "Dubai",
   "zemlja": "UAE",
   "mesto": "Dubai World Trade Centre",
@@ -20,14 +20,14 @@
   "ritam": "",
   "opis": "Regionalni sajam komercijalne i ambalazne stampe za Bliski istok i severnu Afriku. Za ofset stampariju je koristan kao pregled masina za stampu ambalaze i etiketa i kao kontakt sa dobavljacima koji pokrivaju region.",
   "izlagaci": [],
-  "izlagaci_nap": "lista izlagaca nije mogla da se procita sa zvanicnog sajta",
-  "br_izlagaca": 300,
+  "izlagaci_nap": "stranica sa listom izlagaca na zvanicnom sajtu nije mogla da se otvori",
+  "br_izlagaca": 250,
   "br_posetilaca": 8000,
   "brojke_izdanje": "",
-  "ulaznice": "nije objavljeno",
+  "ulaznice": "cena i rok registracije nisu navedeni na procitanim stranicama; ranije registracije i ulaznice vaze za novi termin",
   "link": "https://www.gulfprintpack.com/",
-  "izvor_nap": "termin i brojke iz clanka Labels & Labeling (labelsandlabeling.com); brojke su opste (skoro 300 izlagaca, preko 8000 posetilaca), bez navedene godine",
-  "provereno": "2026-12-03"
+  "izvor_nap": "termin i mesto sa zvanicnog sajta; brojke su najava organizatora za 2027, ne rezultat odrzanog izdanja: pocetna stranica navodi 250+ izlagaca i 8000+ posetilaca, a FAQ preko 300 izlagaca",
+  "provereno": "2026-12-07"
  },
  {
   "id": "printpack-india-2027",
@@ -49,15 +49,28 @@
   "znacaj": 2,
   "ritam": "svake 2 godine",
   "opis": "Najveci indijski sajam masina za stampu, doradu i ambalazu u organizaciji udruzenja IPAMA. Zanimljiv je zbog povoljnih indijskih masina za doradu i konverting, kojih ima malo na evropskim sajmovima.",
-  "izlagaci": [],
-  "izlagaci_nap": "lista izlagaca nije procitana; sajt navodi da je prostor rasprodat",
+  "izlagaci": [
+   "Bobst India",
+   "Heidelberg India",
+   "Komori India",
+   "Muller Martini (India)",
+   "Manugraph India",
+   "Nilpeter India",
+   "Omet India",
+   "Konica Minolta Business Solutions India",
+   "Canon India",
+   "Fujifilm India",
+   "Zund India",
+   "Kurz India"
+  ],
+  "izlagaci_nap": "izbor sa zvanicne liste izlagaca za 2027 (PPI-27, oko 566 firmi na listi); FAQ organizatora navodi oko 600 izlagaca, a sajt da je prostor rasprodat",
   "br_izlagaca": null,
   "br_posetilaca": null,
   "brojke_izdanje": "",
-  "ulaznice": "cena nije objavljena; registracija posetilaca preko booking.printpackipama.com",
+  "ulaznice": "naknada za ulaz nije navedena; registracija i bedz na salterima na ulazu, preporucena predregistracija preko booking.printpackipama.com; radno vreme 10-18h svakog dana",
   "link": "https://www.printpackipama.com/",
   "izvor_nap": "ritam (svake 2 godine) izveden iz prethodnog izdanja u februaru 2025, sajt ga ne navodi izricito",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "cprint-lyon-2027",
@@ -82,10 +95,10 @@
   "br_izlagaca": null,
   "br_posetilaca": null,
   "brojke_izdanje": "",
-  "ulaznice": "cena nije objavljena; bedz se narucuje unapred na sajtu",
+  "ulaznice": "cena nije objavljena; bedz se narucuje unapred na sajtu; samo za profesionalce (organizator proverava delatnost), mladji od 18 nemaju pristup; firme u osnivanju i polaznici strucnih obuka treba da se jave organizatoru do 31.12.2026",
   "link": "https://www.salon-cprint.com/en/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "sign-china-shenzhen-2027",
@@ -112,7 +125,7 @@
   "ulaznice": "besplatna registracija posetilaca preko sajta",
   "link": "https://www.signchinashow.com/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "hunkeler-innovationdays-2027",
@@ -134,22 +147,25 @@
   "izlagaci": [
    "Hunkeler",
    "Muller Martini",
-   "Screen Europe",
+   "Screen",
    "Ricoh",
    "HP",
    "Canon",
-   "Heidelberg",
+   "Heidelberger Druckmaschinen",
    "Xerox",
-   "Koenig & Bauer"
+   "Koenig & Bauer",
+   "Horizon International",
+   "MBO Postpress Solutions",
+   "Tecnau"
   ],
-  "izlagaci_nap": "izlagaci 2027 prikazani na sajtu kao logotipi (imena procitana iz linkova); puna lista nije procitana",
+  "izlagaci_nap": "izbor sa zvanicne liste izlagaca za 2027 (96 izlagaca na listi)",
   "br_izlagaca": 120,
   "br_posetilaca": 6800,
   "brojke_izdanje": "2025",
-  "ulaznice": "cena nije objavljena; registracija preko reg.innovationdays.com",
+  "ulaznice": "ulaz besplatan; predregistracija je obavezna (reg.innovationdays.com), ulaz samo sa personalizovanim bedzom; rok nije naveden",
   "link": "https://www.innovationdays.com/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "dpes-sign-expo-china-2027",
@@ -182,7 +198,7 @@
   "ulaznice": "cena nije objavljena; predregistracija na visitor.dpes.cn",
   "link": "https://www.chinasignexpo.com/",
   "izvor_nap": "broj posetilaca (150.000+) je sa sajta bez navedene godine",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "apppexpo-2027",
@@ -222,7 +238,7 @@
   "ulaznice": "besplatna registracija na sajtu (REGISTER FOR FREE)",
   "link": "https://www.apppexpo.com/",
   "izvor_nap": "brojke (1500+ izlagaca, 160.000+ poseta, 170.000+ m2) su sa sajta bez navedene godine",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "printing-south-china-2027",
@@ -232,7 +248,7 @@
   "termin_nap": "",
   "grad": "Guangdzou",
   "zemlja": "Kina",
-  "mesto": "China Import & Export Fair Complex (Canton Fair Complex), Area A",
+  "mesto": "China Import & Export Fair Complex (Canton Fair Complex), Area A, hale 1.1-5.1",
   "region": "kina",
   "oblasti": [
    "ofset",
@@ -261,8 +277,8 @@
   "brojke_izdanje": "",
   "ulaznice": "besplatno za strucne posetioce uz predregistraciju; mladji od 18 nemaju pristup",
   "link": "https://www.printingsouthchina.com/",
-  "izvor_nap": "brojke (2200+ izlagaca, 138.000+ posetilaca, 15 hala) odnose se na sva 4 sajma zajedno, sajt ne navodi godinu",
-  "provereno": "2026-12-03"
+  "izvor_nap": "brojke (2200+ izlagaca, 138.000+ posetilaca, 15 hala) odnose se na sva 4 sajma zajedno, sajt ne navodi godinu; FAQ za 2027 navodi oko 1000 izlagaca na samom sajmu Printing South China",
+  "provereno": "2026-12-07"
  },
  {
   "id": "cce-inprint-munich-2027",
@@ -318,7 +334,7 @@
   "ulaznice": "nije objavljeno",
   "link": "https://europe.fespa.com/",
   "izvor_nap": "brojke (600+ izlagaca, 16.000+ posetilaca) su sa europe.fespa.com bez navedene godine; mesto (Messe Munchen) iz saopstenja prenetog u strukovnim medijima (largeformatreview.com)",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "print-china-2027",
@@ -341,14 +357,14 @@
   "ritam": "svake 4 godine",
   "opis": "Najveci sajam graficke industrije u Kini i Aziji u 2027. godini, sa kompletnim lancem: ofset, digitalna stampa, dorada, ambalaza i etikete. Organizator navodi da je prijavljeno preko 150.000 m2, pa je ovo glavna prilika da se kineski proizvodjaci masina za doradu vide u radu.",
   "izlagaci": [],
-  "izlagaci_nap": "lista izlagaca nije objavljena na procitanim stranicama; organizator navodi preko 150.000 m2 prijavljenog prostora (jul 2026)",
+  "izlagaci_nap": "lista izlagaca nije objavljena na procitanim stranicama; organizator ocekuje preko 1000 izlagaca, 150.000 m2 prostora i preko 200.000 poseta",
   "br_izlagaca": null,
   "br_posetilaca": null,
   "brojke_izdanje": "",
-  "ulaznice": "nije objavljeno",
+  "ulaznice": "cena nije objavljena; otvorena je predregistracija strucnih posetilaca preko zvanicnog sajta, WeChat naloga i mini programa sajma",
   "link": "https://www.printchina.com/",
   "izvor_nap": "zvanicni sajt printchina.com nije mogao da se procita; termin i mesto sa sajta organizatora chinaprint.com.cn. Ritam (svake 4 godine) nije izricito naveden - prethodno izdanje bilo je 2023",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "wepack-sinofoldingcarton-2027",
@@ -376,7 +392,7 @@
   "ulaznice": "cena nije objavljena; predregistracija na sajtu",
   "link": "https://www.sino-foldingcarton.com/en-gb.html",
   "izvor_nap": "brojke (1300+ izlagaca, 140.000+ posetilaca) odnose se na celu WEPACK grupu sajmova, bez navedene godine; drugi sajt: https://www.sino-corrugated.com/",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "print4all-2027",
@@ -434,7 +450,7 @@
   "ulaznice": "2000 jena na ulazu; besplatno uz predregistraciju",
   "link": "https://www.igas-tokyo.jp/en/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "k-print-2027",
@@ -495,7 +511,7 @@
   "ulaznice": "za 2027 nije objavljeno; 2026: pojedinacna ulaznica 800 RSD, parking 300 RSD/sat",
   "link": "https://sajam.rs/en/calendar-2026/grafima/",
   "izvor_nap": "brojke (55 izlagaca od cega 4 strana, 7000 posetilaca) su iz tabele na stranici sajma, bez navedene godine",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "printing-united-expo-2027",
@@ -526,7 +542,7 @@
   "ulaznice": "cene za 2027 nisu objavljene; 2026: samo izlozba 75 USD (besplatno za clanove Alliance)",
   "link": "https://www.printingunited.com/",
   "izvor_nap": "brojke za 2026 su preliminarne (saopstenje printing.org)",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "pack-print-international-2027",
@@ -536,7 +552,7 @@
   "termin_nap": "",
   "grad": "Bangkok",
   "zemlja": "Tajland",
-  "mesto": "BITEC",
+  "mesto": "BITEC, hale 100-101",
   "region": "azija",
   "oblasti": [
    "ofset",
@@ -566,10 +582,10 @@
   "br_izlagaca": 300,
   "br_posetilaca": 14327,
   "brojke_izdanje": "2025",
-  "ulaznice": "cena nije objavljena; registracija posetilaca na sajtu",
+  "ulaznice": "ulaz besplatan za poslovne i strucne posetioce; registracija posetilaca za 2027 jos nije otvorena",
   "link": "https://www.pack-print.de/",
-  "izvor_nap": "broj izlagaca (300 iz 20 zemalja) je iz saopstenja na otvaranju 2025; ritam nije izricito naveden (2025, 2027)",
-  "provereno": "2026-12-03"
+  "izvor_nap": "broj izlagaca (300 iz 20 zemalja) je iz saopstenja na otvaranju 2025",
+  "provereno": "2026-12-07"
  },
  {
   "id": "fachpack-2027",
@@ -594,10 +610,10 @@
   "br_izlagaca": null,
   "br_posetilaca": null,
   "brojke_izdanje": "",
-  "ulaznice": "nije objavljeno",
+  "ulaznice": "cene nisu objavljene; karte se prodaju samo online, TicketShop se otvara pred sajam",
   "link": "https://www.fachpack.de/en",
   "izvor_nap": "brojke sa poslednjeg izdanja (2025) nisu navedene na procitanim stranicama",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "the-print-show-2027",
@@ -626,7 +642,7 @@
   "ulaznice": "ulaz besplatan uz registraciju; ista ulaznica vazi i za The Sign Show",
   "link": "https://www.theprintshow.co.uk/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "sign-china-shanghai-2027",
@@ -653,7 +669,7 @@
   "ulaznice": "besplatna registracija posetilaca preko sajta",
   "link": "https://www.signchinashow.com/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "loupe-europe-2027",
@@ -679,10 +695,10 @@
   "br_izlagaca": 670,
   "br_posetilaca": 37122,
   "brojke_izdanje": "2025",
-  "ulaznice": "nije objavljeno",
+  "ulaznice": "cene nisu objavljene (razlikuju se po kategoriji posetioca); registracija se otvara blize terminu sajma; samo strucni posetioci stariji od 18 godina",
   "link": "https://www.loupe-europe.com/",
   "izvor_nap": "ritam nije izricito naveden na sajtu (prethodno izdanje 2025)",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "eurasia-packaging-istanbul-2027",
@@ -710,7 +726,7 @@
   "ulaznice": "cena nije objavljena; e-ulaznica unapred preko sajta",
   "link": "https://www.packagingfair.com/en",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "loupe-asia-2027",
@@ -739,7 +755,7 @@
   "ulaznice": "nije objavljeno",
   "link": "https://www.loupe-asia.com/",
   "izvor_nap": "ritam (svake 2 godine) iz kataloga tradefairdates.com",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "drupa-2028",
@@ -771,7 +787,7 @@
   "ulaznice": "prodaja karata jos nije otvorena (ticket shop zatvoren); cene nisu objavljene",
   "link": "https://www.drupa.com/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "ipack-ima-2028",
@@ -828,7 +844,7 @@
   "ulaznice": "nije objavljeno",
   "link": "https://www.printingunited.com/",
   "izvor_nap": "brojke za 2026 su preliminarne (saopstenje printing.org)",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "all-in-print-china-2028",
@@ -871,7 +887,7 @@
   "ulaznice": "nije objavljeno",
   "link": "https://www.allinprint.com/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "apppexpo-2028",
@@ -899,7 +915,7 @@
   "ulaznice": "nije objavljeno",
   "link": "https://www.apppexpo.com/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "cprint-lyon-2028",
@@ -927,7 +943,7 @@
   "ulaznice": "nije objavljeno",
   "link": "https://www.salon-cprint.com/en/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "dpes-sign-expo-china-2028",
@@ -954,7 +970,7 @@
   "ulaznice": "nije objavljeno",
   "link": "https://www.chinasignexpo.com/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "fespa-global-print-expo-2028",
@@ -1013,7 +1029,7 @@
   "ulaznice": "nije objavljeno",
   "link": "https://sajam.rs/en/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "k-print-2028",
@@ -1073,7 +1089,7 @@
   "ulaznice": "nije objavljeno",
   "link": "https://www.printingsouthchina.com/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  },
  {
   "id": "sign-china-shanghai-2028",
@@ -1100,6 +1116,6 @@
   "ulaznice": "nije objavljeno",
   "link": "https://www.signchinashow.com/",
   "izvor_nap": "",
-  "provereno": "2026-12-03"
+  "provereno": "2026-12-07"
  }
 ]

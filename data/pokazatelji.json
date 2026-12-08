@@ -3,8 +3,8 @@
   "id": "aluminijum",
   "naziv": "Aluminijum LME (3 meseca)",
   "jedinica": "USD/t",
-  "vrednost": 2842.0,
-  "datum": "2026-12-04",
+  "vrednost": 2816.5,
+  "datum": "2026-12-07",
   "izvor": "Westmetall (LME zvanicne cene)",
   "link": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
   "nap": "LME aluminijum, zvanicna cena za 3 meseca (3-month), dnevna tabela Westmetall - sve tri vrednosti procitane sa iste stranice. Cash-settlement sa iste tabele: 2983.00 (27.11), 3114.00 (30.10), 3222.00 (28.08). Sumnja: cash je krajem novembra neuobicajeno iznad 3M (backwardation ~150 USD, 24.11. cak 3120.50 prema 2789.00), zato je kao glavna uzeta 3M serija. Trading Economics za 27.11. navodi 2782.70 USD/t (zatvaranje, druga serija).",
@@ -40,6 +40,10 @@
    [
     "2026-12-04",
     2842.0
+   ],
+   [
+    "2026-12-07",
+    2816.5
    ]
   ]
  },
@@ -47,8 +51,8 @@
   "id": "nafta_brent",
   "naziv": "Nafta Brent (fjucers, prvi mesec)",
   "jedinica": "USD/bbl",
-  "vrednost": 92.88,
-  "datum": "2026-12-07",
+  "vrednost": 90.46,
+  "datum": "2026-12-08",
   "izvor": "Trading Economics (tekuca) / Yahoo Finance BZ=F (istorija)",
   "link": "https://tradingeconomics.com/commodity/brent-crude-oil",
   "nap": "ICE Brent fjucers prvog meseca. Tekuca vrednost sa Trading Economics (30.11, u toku dana; ista stranica u tabeli pokazuje 91.78). Istorija: Yahoo Finance BZ=F zatvaranje (https://finance.yahoo.com/quote/BZ=F/history/), ciji je poslednji red tek 25.11 (90.91, dupli red za taj datum). Mesanje dva izvora - mala odstupanja moguca. Kontrola: FRED DCOILBRENTEU (spot Dated Brent) 120.15 (30.10), 89.75 (28.08), 91.80 (24.11). Cena je naglo pala 02.11 (FRED 107.39), pa TE prikazuje mesecni pad od samo ~12%.",
@@ -84,6 +88,10 @@
    [
     "2026-12-07",
     92.88
+   ],
+   [
+    "2026-12-08",
+    90.46
    ]
   ]
  },
@@ -123,8 +131,8 @@
   "id": "celuloza_nbsk",
   "naziv": "Celuloza cetinarska (Kina, fjucers SHFE)",
   "jedinica": "CNY/t",
-  "vrednost": 4618,
-  "datum": "2026-12-04",
+  "vrednost": 4614,
+  "datum": "2026-12-07",
   "izvor": "Trading Economics",
   "link": "https://tradingeconomics.com/commodity/kraft-pulp",
   "nap": "Zamena za NBSK Evropa (Fastmarkets/PIX cene su iza pretplate): beljena cetinarska kraft celuloza, fjucers SHFE Sangaj (CFD serija Trading Economics), CNY/t. Istorija nije nadjena na citljivoj stranici - null. Stranica navodi +3.61% za mesec dana i +0.04% za godinu, nije preracunavano. Evropska referenca: SCA je 13.02.2026 objavila listu NBSK Evropa 1700 USD/t od marta 2026; novija objava nije nadjena.",
@@ -152,6 +160,10 @@
    [
     "2026-12-04",
     4618
+   ],
+   [
+    "2026-12-07",
+    4614
    ]
   ]
  },
@@ -223,8 +235,8 @@
   "id": "struja_de",
   "naziv": "Struja Nemacka (spot, bazna)",
   "jedinica": "EUR/MWh",
-  "vrednost": 252.41,
-  "datum": "2026-12-04",
+  "vrednost": 249.37,
+  "datum": "2026-12-07",
   "izvor": "Trading Economics (tekuca) / GMK Center po podacima Ember (mesecni proseci)",
   "link": "https://tradingeconomics.com/germany/electricity-price",
   "nap": "PAZNJA - mesane serije: tekuca vrednost je dnevna spot cena (Trading Economics, 27.11), a pre30 i pre90 su MESECNI PROSECI day-ahead cene za oktobar 2026 (169.5) i avgust 2026 (126.1) prema Ember, preuzeto iz clanaka GMK Center (05.11 i 04.09.2026); septembar 145.4. Nije isti tip podatka, poredjenje samo orijentaciono. oenergetice.cz pokazuje neoznacen prosek 240.27 za period 30.10-30.11. TE navodi +45.54% za mesec dana.",
@@ -256,6 +268,10 @@
    [
     "2026-12-04",
     252.41
+   ],
+   [
+    "2026-12-07",
+    249.37
    ]
   ]
  },

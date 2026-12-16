@@ -3,8 +3,8 @@
   "id": "aluminijum",
   "naziv": "Aluminijum LME (3 meseca)",
   "jedinica": "USD/t",
-  "vrednost": 2714.5,
-  "datum": "2026-12-14",
+  "vrednost": 2669.0,
+  "datum": "2026-12-15",
   "izvor": "Westmetall (LME zvanicne cene)",
   "link": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
   "nap": "LME aluminijum, zvanicna cena za 3 meseca (3-month), dnevna tabela Westmetall - sve tri vrednosti procitane sa iste stranice. Cash-settlement sa iste tabele: 2983.00 (27.11), 3114.00 (30.10), 3222.00 (28.08). Sumnja: cash je krajem novembra neuobicajeno iznad 3M (backwardation ~150 USD, 24.11. cak 3120.50 prema 2789.00), zato je kao glavna uzeta 3M serija. Trading Economics za 27.11. navodi 2782.70 USD/t (zatvaranje, druga serija).",
@@ -64,6 +64,10 @@
    [
     "2026-12-14",
     2714.5
+   ],
+   [
+    "2026-12-15",
+    2669.0
    ]
   ]
  },
@@ -71,8 +75,8 @@
   "id": "nafta_brent",
   "naziv": "Nafta Brent (fjucers, prvi mesec)",
   "jedinica": "USD/bbl",
-  "vrednost": 85.01,
-  "datum": "2026-12-15",
+  "vrednost": 83.68,
+  "datum": "2026-12-16",
   "izvor": "Trading Economics (tekuca) / Yahoo Finance BZ=F (istorija)",
   "link": "https://tradingeconomics.com/commodity/brent-crude-oil",
   "nap": "ICE Brent fjucers prvog meseca. Tekuca vrednost sa Trading Economics (30.11, u toku dana; ista stranica u tabeli pokazuje 91.78). Istorija: Yahoo Finance BZ=F zatvaranje (https://finance.yahoo.com/quote/BZ=F/history/), ciji je poslednji red tek 25.11 (90.91, dupli red za taj datum). Mesanje dva izvora - mala odstupanja moguca. Kontrola: FRED DCOILBRENTEU (spot Dated Brent) 120.15 (30.10), 89.75 (28.08), 91.80 (24.11). Cena je naglo pala 02.11 (FRED 107.39), pa TE prikazuje mesecni pad od samo ~12%.",
@@ -128,6 +132,10 @@
    [
     "2026-12-15",
     85.01
+   ],
+   [
+    "2026-12-16",
+    83.68
    ]
   ]
  },
@@ -183,8 +191,8 @@
   "id": "celuloza_nbsk",
   "naziv": "Celuloza cetinarska (Kina, fjucers SHFE)",
   "jedinica": "CNY/t",
-  "vrednost": 4576,
-  "datum": "2026-12-14",
+  "vrednost": 4550,
+  "datum": "2026-12-15",
   "izvor": "Trading Economics",
   "link": "https://tradingeconomics.com/commodity/kraft-pulp",
   "nap": "Zamena za NBSK Evropa (Fastmarkets/PIX cene su iza pretplate): beljena cetinarska kraft celuloza, fjucers SHFE Sangaj (CFD serija Trading Economics), CNY/t. Istorija nije nadjena na citljivoj stranici - null. Stranica navodi +3.61% za mesec dana i +0.04% za godinu, nije preracunavano. Evropska referenca: SCA je 13.02.2026 objavila listu NBSK Evropa 1700 USD/t od marta 2026; novija objava nije nadjena.",
@@ -232,6 +240,10 @@
    [
     "2026-12-14",
     4576
+   ],
+   [
+    "2026-12-15",
+    4550
    ]
   ]
  },
@@ -259,8 +271,8 @@
   "id": "gas_ttf",
   "naziv": "Gas TTF (Holandija, prvi mesec)",
   "jedinica": "EUR/MWh",
-  "vrednost": 71.03,
-  "datum": "2026-12-15",
+  "vrednost": 71.11,
+  "datum": "2026-12-16",
   "izvor": "Trading Economics (tekuca) / S&P Global, Yahoo Finance (istorija)",
   "link": "https://tradingeconomics.com/commodity/eu-natural-gas",
   "nap": "Dutch TTF fjucers prvog meseca. Tekuca: Trading Economics 30.11. pre30: NIJE 30.10 nego Platts month-ahead TTF zatvaranje 27.10.2026 iz clanka S&P Global od 28.10 (drugi procenjivac, 3 dana ranije; 28.10 u toku dana 100.425, kraj oktobra iznad 100 prema GMK/AleaSoft) - koristiti oprezno. pre90: Yahoo Finance TTF=F zatvaranje 31.08 (Yahoo tabela staje na 21.10, pa nije pogodna za dnevno citanje). TE navodi mesecni pad ~9.3%.",
@@ -308,6 +320,10 @@
    [
     "2026-12-15",
     71.03
+   ],
+   [
+    "2026-12-16",
+    71.11
    ]
   ]
  },
@@ -367,8 +383,8 @@
   "id": "eur_usd",
   "naziv": "Kurs EUR/USD",
   "jedinica": "USD za 1 EUR",
-  "vrednost": 1.0754,
-  "datum": "2026-12-14",
+  "vrednost": 1.0733,
+  "datum": "2026-12-15",
   "izvor": "ECB referentni kurs",
   "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-usd.en.html",
   "nap": "Zvanicni referentni kurs ECB (dnevni, oko 16h CET, radnim danima). Sve tri vrednosti sa iste stranice. Kurs za 30.11 jos nije bio objavljen u trenutku citanja.",
@@ -428,6 +444,10 @@
    [
     "2026-12-14",
     1.0754
+   ],
+   [
+    "2026-12-15",
+    1.0733
    ]
   ]
  },
@@ -435,8 +455,8 @@
   "id": "eur_cny",
   "naziv": "Kurs EUR/CNY",
   "jedinica": "CNY za 1 EUR",
-  "vrednost": 7.1966,
-  "datum": "2026-12-14",
+  "vrednost": 7.1896,
+  "datum": "2026-12-15",
   "izvor": "ECB referentni kurs",
   "link": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-cny.en.html",
   "nap": "Zvanicni referentni kurs ECB (dnevni, radnim danima). Sve tri vrednosti sa iste stranice. Kurs za 30.11 jos nije bio objavljen u trenutku citanja.",
@@ -488,6 +508,10 @@
    [
     "2026-12-14",
     7.1966
+   ],
+   [
+    "2026-12-15",
+    7.1896
    ]
   ]
  },

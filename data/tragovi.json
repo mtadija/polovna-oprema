@@ -110,9 +110,9 @@
  {
   "id": "t10",
   "naziv": "Royal De Vries (Koninklijke Drukkerij De Vries Vouwkartonnage) u stecaju",
-  "mesto": "Holandija, Leeuwarden",
+  "mesto": "Holandija, Sneek (ranije upisano Leeuwarden)",
   "opis": "Proizvodjac kartonske ambalaze, stecaj u junu 2026.",
-  "status": "Aukcija opreme nije nadjena.",
+  "status": "Aukcija opreme nije nadjena. Dopuna 17.12.2026: oprema je vec prodata. Po clanku Sneeker Dagblad od 28.10.2026 i PRINTmatters od 03.11.2026 inventar je prodavala onlajn kuca Auctivo (https://go.auctivo.net/royal-de-vries): aukcija otvorena 20.10.2026, zatvaranje 10.11.2026 od 14:00, razgledanje 06.11.2026, 425 lotova - tri stance Bobst Autoplatine SP 104, lepilice kutija Bobst i Heidelberg (medju njima Heidelberg Diana PRO 114), okretac-slagac Baumann, Agfa razvijacica ploca, ploter Zund, viljuskari Toyota i Still. Najvece linije, medju njima Koenig & Bauer RA 106-7-LTTL iz 2021, kupila je u avgustu firma Allaoui iz Aachena i po clanku su vec prodate. Ishod aukcije (cene, neprodati lotovi) nije procitan. Ispravka mesta: po faillissementsdossier.nl pogon je u Sneeku (Einsteinstraat 5), ne u Leeuwardenu; stecaj od 16.06.2026, predmet F.18/26/151, 98 zaposlenih, nastavka rada nema (vest od 02.08.2026). Izvori: https://www.sneekerdagblad.nl/regio/inventaris-van-royal-de-vries-uit-sneek-onder-de-hamer i https://www.printmatters.nl/branchenieuws/inventaris-royal-de-vries-wordt-online-geveild/",
   "pratiti": "Pratiti Troostwijk i faillissementsdossier.nl.",
   "link1": "https://www.packaging-gateway.com/?p=134088",
   "link2": "",
@@ -220,7 +220,7 @@
   "naziv": "ALSU - prodaja imovine stecajnih duznika",
   "mesto": "Srbija",
   "opis": "Pretraga polja Predmet (stamp, grafic, ofset, knjigovez, papir, savijac - cirilicom): nema aktivne prodaje graficke opreme. Jedini aktivan pogodak je Egzakta Medika u stecaju (Zemun), javno prikupljanje ponuda 24.12.2026, procenjena vrednost 473.241,29 RSD.",
-  "status": "Stanje 16.12.2026: jedan pogodak za upit \"stamp\" (isti oglas kao ranije), ostali upiti bez pogodaka.",
+  "status": "Stanje 17.12.2026: jedan pogodak za upit \"stamp\" (isti oglas kao ranije), ostali upiti bez pogodaka.",
   "pratiti": "Ponavljati upit pri svakom pokretanju.",
   "link1": "https://alsu.gov.rs/ci/stecajni-postupak/oglasi-prodaje/",
   "link2": "",
@@ -256,7 +256,7 @@
   "naziv": "Aubin Imprimeur",
   "mesto": "Francuska, Liguge (Vienne)",
   "opis": "Po clanku Le Journal des Entreprises od 08.06.2026: postupak redressement judiciaire otvoren 02.02.2026; privredni sud u Poatjeu produzio je period posmatranja do 02.02.2027. Promet 2024: 18,3 mil. EUR, 98 zaposlenih.",
-  "status": "Firma radi; prodaje opreme nema.",
+  "status": "Firma radi; prodaje opreme nema. Dopuna 17.12.2026: po clanku info.fr od 10.07.2026 (ispravljen 16.07.2026) u Aubin Imprimeur planirano je ukidanje 20 radnih mesta (firma ima 92 zaposlena po tekstu, 95 po uvodu); sud je do kraja jula 2026 trebalo da potvrdi socijalni plan. Period posmatranja produzen do februara 2027. Clanak kao datum otvaranja postupka navodi 24.04.2026, sto se ne slaze sa 02.02.2026 iz ranijeg izvora - nije razjasnjeno. Masine i prodaja se ne pominju. Izvor: https://info.fr/poitiers-liquidation-brelet-transports-20-postes-menaces-aubin/",
   "pratiti": "Proveriti posle 02.02.2027; pratiti Interencheres.",
   "link1": "https://www.lejournaldesentreprises.com/breve/aubin-imprimeur-obtient-un-sursis-de-six-mois-2144309",
   "link2": "",
@@ -598,5 +598,41 @@
   "link2": "https://www.netbid.com/en/auctions/33710646-33710643-paperboard-machine-equipment-and-packaging-from-folding-boxboard-eerbeek-b-v-folbb",
   "izvor": "NOS (clanak od 29.08.2026) i NetBid - procitano 16.12.2026",
   "dodato": "2026-12-16"
+ },
+ {
+  "id": "t51",
+  "naziv": "Roto Armor (SAS) - sudska likvidacija stamparije",
+  "mesto": "Francuska, Chatelaudren-Plouagat (Cotes-d'Armor, Bretanja)",
+  "opis": "Stamparija (delatnost 18.12Z, autre imprimerie - labeur), SAS osnovan 01.01.1997, adresa ZA de Fournello, 22170 Chatelaudren-Plouagat. Obustava placanja 15.07.2026; presudom od 22.07.2026 prekinut plan sauvegarde i otvoren redressement judiciaire; sudska likvidacija presudom od 14.10.2026 (sud u Saint-Brieuc), objava BODACC 20.10.2026. Likvidator Me Bruno David, 30 bis place Saint-Michel, BP 4240, 22042 Saint-Brieuc. Zaposleni: razred 20 do 49 (INSEE 2023). Promet 12,24 mil. EUR (2023, na strani oznaceno 'a confirmer'). Oprema nije navedena. Stariji slucaj, nije bio u listi.",
+  "status": "Likvidacija u toku. Na procitanoj strani (sacuvana kopija od 26.10.2026) nema popisa opreme, roka za ponude ni kalendara prodaje. Aukcija ili prodaja opreme nije nadjena (pretraga 17.12.2026).",
+  "pratiti": "Pitati likvidatora za popis opreme i nacin prodaje (naziv firme upucuje na rotacionu stampu - proveriti ima li tabacnih masina i dorade); pratiti Interencheres i Actify.",
+  "link1": "https://www.francereprises.com/vigie/entreprise/410725956",
+  "link2": "",
+  "izvor": "francereprises.com (podaci BODACC) - procitano 17.12.2026",
+  "dodato": "2026-12-17"
+ },
+ {
+  "id": "t52",
+  "naziv": "PPA (SAS) - sudska likvidacija stamparije",
+  "mesto": "Francuska, Montreuil (Seine-Saint-Denis)",
+  "opis": "Stamparija (delatnost 18.12Z), SAS osnovan 06.07.2006, adresa 2 Avenue Pdt Salvador Allende, ZI Mozinor, 93100 Montreuil. Obustava placanja 01.01.2026; redressement judiciaire presudom od 06.02.2026; sudska likvidacija presudom od 15.06.2026 (sud u Parizu), objava BODACC 01.07.2026. Likvidator Me Marc-Antoine Rey, BDR & Associes, 34 rue Sainte-Anne, 75001 Paris. 26 zaposlenih (2023). Oprema nije navedena. Stariji slucaj, nije bio u listi.",
+  "status": "Likvidacija u toku. Strana navodi da rok za ponude nije objavljen; popis opreme i kalendar prodaje nisu dati. Prodaja opreme nije nadjena (stanje 17.12.2026); moguce da je imovina vec unovcena - nije provereno.",
+  "pratiti": "Pitati likvidatora da li je oprema vec prodata; pratiti Interencheres i Actify.",
+  "link1": "https://www.francereprises.com/vigie/entreprise/491115499",
+  "link2": "",
+  "izvor": "francereprises.com (podaci BODACC) - procitano 17.12.2026",
+  "dodato": "2026-12-17"
+ },
+ {
+  "id": "t53",
+  "naziv": "Tipografia PI-ME Editrice S.r.l. - Liquidazione Giudiziale 56/2026, Tribunale di Pavia",
+  "mesto": "Italija, Pavia (Via Vigentina 136)",
+  "opis": "Stamparija i izdavac; sudska likvidacija br. 56/2026 proglasena 01.09.2026 pred Tribunale di Pavia. Sudija Anna Molinari, stecajni upravnik (curatore) Mauro Zampollo. Rociste za ispitivanje potrazivanja bilo je zakazano za 02.12.2026 u 11:00. Zaposleni i masine nisu navedeni. Stariji slucaj, nije bio u listi.",
+  "status": "Postupak u toku. Na portalu poverilaca nema podataka o prodaji imovine. Aukcija opreme nije nadjena (pretraga 17.12.2026).",
+  "pratiti": "Pitati upravnika za popis masina; pratiti Industrial Discount, astegiudiziarie.it i Portale delle Vendite Pubbliche.",
+  "link1": "https://www.portalecreditori.it/procedura?id=em9Vpb7dMO",
+  "link2": "",
+  "izvor": "Portale dei creditori (Fallco) - procitano 17.12.2026",
+  "dodato": "2026-12-17"
  }
 ]

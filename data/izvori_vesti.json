@@ -48,6 +48,14 @@
   "napomena": "Od 07.12.2026 cita se arhiva (/archive/, 30 vesti sa datumima); strana /news/ je tog dana vratila zastarelu kopiju. Kratke vesti o najavama poskupljenja citljive su u celini; duzi clanci su iza pretplate (vide se naslov, datum i uvodni pasus)."
  },
  {
+  "naziv": "EUWID Papier und Zellstoff",
+  "adresa": "https://www.euwid-papier.de/archiv/",
+  "oblast": "cene",
+  "jezik": "de",
+  "cita_se": "delimicno",
+  "napomena": "Nemacko izdanje EUWID-a, dodato 17.12.2026: arhiva sa trzisnim izvestajima po zemljama (Italija, Francuska, Velika Britanija - graficki papiri i karton). Clanci su iza pretplate; vide se naslov, datum i uvodni pasus."
+ },
+ {
   "naziv": "Fastmarkets (RISI) Insights",
   "adresa": "https://www.fastmarkets.com/insights/category/forest-products/",
   "oblast": "cene",

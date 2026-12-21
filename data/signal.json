@@ -1,5 +1,5 @@
 {
- "datum": "2026-12-18",
+ "datum": "2026-12-21",
  "pocetak": "2026-11-30",
  "pravilo": [
   "Sirovina ili trosak (aluminijum, nafta, polipropilen, celuloza, gas, vozarine): rast od 5% i vise za 30 dana = 1 bod, 10% i vise = 2 boda; rast od 10% i vise za 90 dana = jos 1 bod.",
@@ -39,10 +39,11 @@
    "id": "karton",
    "naziv": "Karton",
    "nivo": 2,
-   "bodovi": 5,
+   "bodovi": 6,
    "razlozi": [
     "Kontejnerski prevoz Sangaj-Roterdam (Drewry WCI): +39.7% za 30 dana, nema podatka za 90 dana (2 b.)",
-    "Najave poskupljenja: Smurfit Westrock +110 EUR/t od 01.01.2027; Solidus +8-10% od 18.01.2027 (3 b.)"
+    "Najave poskupljenja: Smurfit Westrock +110 EUR/t od 01.01.2027; Solidus +8-10% od 18.01.2027 (3 b.)",
+    "Zastoj u snabdevanju: La Rochette Cartonboard (FBB karton, 150.000 t godisnje) pred likvidacijom, vlasnik Mutares odustaje; La Rochette: ponude za preuzimanje do 4. januara, rociste o likvidaciji 6. januara 2027 (1 b.)"
    ],
    "znaci": "Poskupljenje je najavljeno ili vise pokazatelja raste; razmotri nabavku pre datuma stupanja na snagu."
   },

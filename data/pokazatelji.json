@@ -95,8 +95,8 @@
   "id": "nafta_brent",
   "naziv": "Nafta Brent (fjucers, prvi mesec)",
   "jedinica": "USD/bbl",
-  "vrednost": 90.8,
-  "datum": "2026-12-24",
+  "vrednost": 90.77,
+  "datum": "2026-12-28",
   "izvor": "Trading Economics (tekuca) / Yahoo Finance BZ=F (istorija)",
   "link": "https://tradingeconomics.com/commodity/brent-crude-oil",
   "nap": "ICE Brent fjucers prvog meseca. Tekuca vrednost sa Trading Economics (30.11, u toku dana; ista stranica u tabeli pokazuje 91.78). Istorija: Yahoo Finance BZ=F zatvaranje (https://finance.yahoo.com/quote/BZ=F/history/), ciji je poslednji red tek 25.11 (90.91, dupli red za taj datum). Mesanje dva izvora - mala odstupanja moguca. Kontrola: FRED DCOILBRENTEU (spot Dated Brent) 120.15 (30.10), 89.75 (28.08), 91.80 (24.11). Cena je naglo pala 02.11 (FRED 107.39), pa TE prikazuje mesecni pad od samo ~12%.",
@@ -176,6 +176,10 @@
    [
     "2026-12-24",
     90.8
+   ],
+   [
+    "2026-12-28",
+    90.77
    ]
   ]
  },
@@ -183,8 +187,8 @@
   "id": "polipropilen",
   "naziv": "Polipropilen PP (Kina, fjucers DCE)",
   "jedinica": "CNY/t",
-  "vrednost": 8566,
-  "datum": "2026-12-25",
+  "vrednost": 8620,
+  "datum": "2026-12-28",
   "izvor": "Trading Economics",
   "link": "https://tradingeconomics.com/commodity/polypropylene",
   "nap": "Kina, polipropilen fjucers (Dalian DCE, CFD serija Trading Economics), CNY po toni - NIJE evropska cena. Istorijske vrednosti nisu nadjene na citljivoj stranici (investing.com tabela zastarela, SunSirs i CEIC se ne ucitavaju), zato null. Stranica navodi samo procente: -13.44% za mesec dana, +38.66% za godinu - nije preracunavano.",
@@ -240,6 +244,10 @@
    [
     "2026-12-25",
     8566
+   ],
+   [
+    "2026-12-28",
+    8620
    ]
   ]
  },
@@ -247,8 +255,8 @@
   "id": "celuloza_nbsk",
   "naziv": "Celuloza cetinarska (Kina, fjucers SHFE)",
   "jedinica": "CNY/t",
-  "vrednost": 4564,
-  "datum": "2026-12-24",
+  "vrednost": 4542,
+  "datum": "2026-12-25",
   "izvor": "Trading Economics",
   "link": "https://tradingeconomics.com/commodity/kraft-pulp",
   "nap": "Zamena za NBSK Evropa (Fastmarkets/PIX cene su iza pretplate): beljena cetinarska kraft celuloza, fjucers SHFE Sangaj (CFD serija Trading Economics), CNY/t. Istorija nije nadjena na citljivoj stranici - null. Stranica navodi +3.61% za mesec dana i +0.04% za godinu, nije preracunavano. Evropska referenca: SCA je 13.02.2026 objavila listu NBSK Evropa 1700 USD/t od marta 2026; novija objava nije nadjena.",
@@ -320,6 +328,10 @@
    [
     "2026-12-24",
     4564
+   ],
+   [
+    "2026-12-25",
+    4542
    ]
   ]
  },
@@ -347,8 +359,8 @@
   "id": "gas_ttf",
   "naziv": "Gas TTF (Holandija, prvi mesec)",
   "jedinica": "EUR/MWh",
-  "vrednost": 64.75,
-  "datum": "2026-12-25",
+  "vrednost": 64.6,
+  "datum": "2026-12-28",
   "izvor": "Trading Economics (tekuca) / S&P Global, Yahoo Finance (istorija)",
   "link": "https://tradingeconomics.com/commodity/eu-natural-gas",
   "nap": "Dutch TTF fjucers prvog meseca. Tekuca: Trading Economics 30.11. pre30: NIJE 30.10 nego Platts month-ahead TTF zatvaranje 27.10.2026 iz clanka S&P Global od 28.10 (drugi procenjivac, 3 dana ranije; 28.10 u toku dana 100.425, kraj oktobra iznad 100 prema GMK/AleaSoft) - koristiti oprezno. pre90: Yahoo Finance TTF=F zatvaranje 31.08 (Yahoo tabela staje na 21.10, pa nije pogodna za dnevno citanje). TE navodi mesecni pad ~9.3%.",
@@ -416,6 +428,10 @@
    [
     "2026-12-25",
     64.75
+   ],
+   [
+    "2026-12-28",
+    64.6
    ]
   ]
  },

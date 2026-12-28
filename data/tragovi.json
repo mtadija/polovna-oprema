@@ -220,7 +220,7 @@
   "naziv": "ALSU - prodaja imovine stecajnih duznika",
   "mesto": "Srbija",
   "opis": "Pretraga polja Predmet (stamp, grafic, ofset, knjigovez, papir, savijac - cirilicom): nema aktivne prodaje graficke opreme. Jedini aktivan pogodak je Egzakta Medika u stecaju (Zemun), javno prikupljanje ponuda 24.12.2026, procenjena vrednost 473.241,29 RSD.",
-  "status": "Stanje 25.12.2026: nema aktivne prodaje graficke opreme; upit \"stamp\" vise nema pogodaka, \"papir\" vraca samo prodaju Buducnost AD Jagodina kao pravnog lica.",
+  "status": "Stanje 28.12.2026: nema aktivne prodaje graficke opreme; upit \"papir\" vraca samo prodaju Buducnost AD Jagodina kao pravnog lica, ostali upiti bez pogodaka.",
   "pratiti": "Ponavljati upit pri svakom pokretanju.",
   "link1": "https://alsu.gov.rs/ci/stecajni-postupak/oglasi-prodaje/",
   "link2": "",
@@ -688,7 +688,7 @@
   "naziv": "Aukcija Troostwijk u Novoj Pazovi - Professional Graphic & Printing Equipment #1 (A1-55254)",
   "mesto": "Srbija, Nova Pazova",
   "opis": "Onlajn aukcija graficke opreme i opreme za kovertiranje i postu, 51 lot. Stampa: Heidelberg GTO 52-4 (2001), GTO VP 46 (1978), GTO 46 Z (1980), dve masine za stampu koverata Halm. Dorada: linija za brosure Horizon SPF-20 + VAC-100a + FC-20, dve savijacice Stahl T36, dva noza Wohlenberg 76, Nagel Foldnak 8, busilica Nagel Citoborma. Kovertirke Kern K686, Pitney Bowes, W+D BB300, Bell & Howell, Neopost; linija za pakovanje u foliju CMC Pratica; zalihe papira, koverata, folije i kutija. U oglasu ne pise cija je oprema ni da li je stecaj. Kontakt za preuzimanje je na domenu bomaxa.com, a Bomaxa se na svom sajtu predstavlja kao platforma za trgovinu polovnom i novom industrijskom opremom.",
-  "status": "Ponude od 23.12.2026 16:01, zatvaranje od 20.01.2027 14:00. Razgledanje uz najavu. U listu oglasa uneto 8 lotova dorade i papira (stanje 23.12.2026, pre otvaranja ponuda). Dopuna 25.12.2026: na 6 od 8 unetih lotova stoji ponuda u visini pocetne cene (papir 10 EUR, busilica Nagel 10 EUR, Horizon SPF-20 1.000 EUR, Nagel Foldnak 100 EUR, dva noza Wohlenberg 76 po 500 EUR); dve savijacice Stahl jos bez ponude.",
+  "status": "Ponude od 23.12.2026 16:01, zatvaranje od 20.01.2027 14:00. Razgledanje uz najavu. U listu oglasa uneto 8 lotova dorade i papira (stanje 23.12.2026, pre otvaranja ponuda). Dopuna 25.12.2026: na 6 od 8 unetih lotova stoji ponuda u visini pocetne cene (papir 10 EUR, busilica Nagel 10 EUR, Horizon SPF-20 1.000 EUR, Nagel Foldnak 100 EUR, dva noza Wohlenberg 76 po 500 EUR); dve savijacice Stahl jos bez ponude. Dopuna 28.12.2026: Horizon SPF-20 1.800 EUR, busilica Nagel 30 EUR, savijacica Stahl T36.4/36.4/KB-F 500 EUR (prva ponuda); Stahl T36/4-4-F-U jos bez ponude; ostalo isto.",
   "pratiti": "Pratiti ponude na 8 unetih lotova do 20.01.2027; razgledanje dogovoriti preko kontakta sa strane aukcije. Naziv aukcije ima oznaku #1 - moguce su i sledece.",
   "link1": "https://www.troostwijkauctions.com/en/a/professional-graphic-printing-equipment-1-A1-55254",
   "link2": "https://bomaxa.com/sr/graficka-oprema/pregled/92",
@@ -706,5 +706,17 @@
   "link2": "",
   "izvor": "repreneurs.com - strana firme, procitana 23.12.2026",
   "dodato": "2026-12-23"
+ },
+ {
+  "id": "t60",
+  "naziv": "Aukcija RESTLOS - zatvaranje stamparije u Drei Gleichen (STEP 2)",
+  "mesto": "Nemacka, Drei Gleichen (Gutenbergstrasse 3)",
+  "opis": "Onlajn aukcija aukcionara RESTLOS, u oglasu opisana kao zatvaranje poznate stamparije, drugi deo (STEP 2): stamparske masine, pribor, proizvodna tehnika, rezervni delovi, transportna tehnika, radionica, skladisni i kancelarijski namestaj. Ime stamparije u oglasu nije navedeno. Na Machineseeker-u vidjena dva lota: sabirna linija sa klamericom Muller Martini Prima Amrys (1999, oko 22 m) i rotacioni noz Gammerler RS 114 (cena u oglasu 8 EUR). Ispravnost lotova nije proverena (po oglasu).",
+  "status": "Aukcija otvorena 16.12.2026 17:30; lotovi se zatvaraju 12.01.2027 (Gammerler 09:00, Prima Amrys 10:20). U listu oglasa unet lot Prima Amrys (stanje 28.12.2026). Strana aukcije kod aukcionara nije otvarana.",
+  "pratiti": "Naci stranu aukcije kod RESTLOS-a i ceo katalog (moguce su tabacne masine, nozevi, savijacice); proveriti da li postoji i STEP 1 ili sledeci deo.",
+  "link1": "https://www.machineseeker.com/m%C3%BCller+martini-prima+amrys/i-23497990",
+  "link2": "https://www.machineseeker.com/g%C3%A4mmerler-rs+114/i-23497999",
+  "izvor": "Machineseeker - strane dva oglasa, procitano 28.12.2026",
+  "dodato": "2026-12-28"
  }
 ]

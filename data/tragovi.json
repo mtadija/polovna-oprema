@@ -172,10 +172,10 @@
   "naziv": "Maury Imprimeur",
   "mesto": "Francuska (pogon Manchecourt, Loiret)",
   "opis": "Po clanku CB News od 15.09.2026 privredni sud u Parizu otvorio je postupak redressement judiciaire za Maury Imprimeur; cerke firme su u postupku sauvegarde. Pogon Manchecourt ima 380 zaposlenih. Grupa navodi da je od 2024 zatvorila jedan pogon, prodavala imovinu koja nije strateska i zaustavila vise masina.",
-  "status": "Proizvodnja se nastavlja u svim pogonima tokom perioda posmatranja.",
+  "status": "Proizvodnja se nastavlja u svim pogonima tokom perioda posmatranja. Dopuna 29.12.2026: po clanku PrintIndustry.news od 21.12.2026 do roka 17.12.2026 stigle su 4 ponude za preuzimanje pogona Manchecourt; ozbiljnim se smatraju dve - konkurent Riccobono i Normandie Roto Impression (firma iz Maury grupe). Po sadasnjim ponudama posao bi zadrzalo manje od 200 od 385 zaposlenih. Odluka suda i prodaja opreme se ne pominju.",
   "pratiti": "Pitati za zaustavljene masine; pratiti Interencheres i oglase sudskog upravnika.",
   "link1": "https://www.cbnews.fr/medias/maury-imprimeur-est-place-redressement-judiciaire",
-  "link2": "",
+  "link2": "https://www.printindustry.news/story/53294/maury-imprimeur-riccobono-and-normandie-roto-impression-are-contenders-for-the-takeover",
   "izvor": "CB News - clanak procitan 23.11.2026",
   "dodato": "2026-11-23"
  },
@@ -220,7 +220,7 @@
   "naziv": "ALSU - prodaja imovine stecajnih duznika",
   "mesto": "Srbija",
   "opis": "Pretraga polja Predmet (stamp, grafic, ofset, knjigovez, papir, savijac - cirilicom): nema aktivne prodaje graficke opreme. Jedini aktivan pogodak je Egzakta Medika u stecaju (Zemun), javno prikupljanje ponuda 24.12.2026, procenjena vrednost 473.241,29 RSD.",
-  "status": "Stanje 28.12.2026: nema aktivne prodaje graficke opreme; upit \"papir\" vraca samo prodaju Buducnost AD Jagodina kao pravnog lica, ostali upiti bez pogodaka.",
+  "status": "Stanje 29.12.2026: nema aktivne prodaje graficke opreme; upit \"papir\" vraca samo prodaju Buducnost AD Jagodina kao pravnog lica, ostali upiti bez pogodaka.",
   "pratiti": "Ponavljati upit pri svakom pokretanju.",
   "link1": "https://alsu.gov.rs/ci/stecajni-postupak/oglasi-prodaje/",
   "link2": "",
@@ -340,7 +340,7 @@
   "naziv": "Pappenfabrik Trauchgau GmbH & Co. KG - stecajna aukcija fabrike kartona (Troostwijk A7-53356)",
   "mesto": "Nemacka, Halblech",
   "opis": "Aukcija \"Online Insolvency Auction Cardboard Factory Trauchgau\": dva noza Polar 155 X (jedan 2007, po oglasu remontovani), okretac paleta Busch, Krause-Biagosch sekac traka, automatski slagac paleta Baumann BA7, Jagenberg poprecni i rolo sekaci, stanca Bobst SP 1260 E, linija za kasiranje Stock, viljuskari.",
-  "status": "Otvorena 10.12.2026 u 09:00; zatvaranje od 19.01.2027 u 13:00. Stanje 10.12: nozevi Polar 155 X pocetna po 4.000 EUR, bez ponude. Razgledanje po strani lota 13.01. od 10 do 15 h, preuzimanje 27-28.01.2027. Stanje 21.12.2026: noz Polar 155 X lot 28 ima prvu ponudu, 4.000 EUR; lot 41 bez ponude. Stanje 22.12.2026: i lot 41 ima prvu ponudu, 4.000 EUR; lot 28 i dalje 4.000 EUR.",
+  "status": "Otvorena 10.12.2026 u 09:00; zatvaranje od 19.01.2027 u 13:00. Stanje 10.12: nozevi Polar 155 X pocetna po 4.000 EUR, bez ponude. Razgledanje po strani lota 13.01. od 10 do 15 h, preuzimanje 27-28.01.2027. Stanje 21.12.2026: noz Polar 155 X lot 28 ima prvu ponudu, 4.000 EUR; lot 41 bez ponude. Stanje 22.12.2026: i lot 41 ima prvu ponudu, 4.000 EUR; lot 28 i dalje 4.000 EUR. Dopuna 29.12.2026: Polar 155 X lot 41 ponuda 4.200 EUR, lot 28 4.000 EUR.",
   "pratiti": "Dva noza Polar su u pregledu Oglasi. Ostale lotove (okretac paleta Busch, Baumann BA7) otvoriti sa stranice aukcije - nisu pojedinacno procitani.",
   "link1": "https://www.troostwijkauctions.com/en/a/online-insolvency-auction-cardboard-factory-trauchgau-gmbh-co-kg-A7-53356",
   "link2": "",
@@ -688,7 +688,7 @@
   "naziv": "Aukcija Troostwijk u Novoj Pazovi - Professional Graphic & Printing Equipment #1 (A1-55254)",
   "mesto": "Srbija, Nova Pazova",
   "opis": "Onlajn aukcija graficke opreme i opreme za kovertiranje i postu, 51 lot. Stampa: Heidelberg GTO 52-4 (2001), GTO VP 46 (1978), GTO 46 Z (1980), dve masine za stampu koverata Halm. Dorada: linija za brosure Horizon SPF-20 + VAC-100a + FC-20, dve savijacice Stahl T36, dva noza Wohlenberg 76, Nagel Foldnak 8, busilica Nagel Citoborma. Kovertirke Kern K686, Pitney Bowes, W+D BB300, Bell & Howell, Neopost; linija za pakovanje u foliju CMC Pratica; zalihe papira, koverata, folije i kutija. U oglasu ne pise cija je oprema ni da li je stecaj. Kontakt za preuzimanje je na domenu bomaxa.com, a Bomaxa se na svom sajtu predstavlja kao platforma za trgovinu polovnom i novom industrijskom opremom.",
-  "status": "Ponude od 23.12.2026 16:01, zatvaranje od 20.01.2027 14:00. Razgledanje uz najavu. U listu oglasa uneto 8 lotova dorade i papira (stanje 23.12.2026, pre otvaranja ponuda). Dopuna 25.12.2026: na 6 od 8 unetih lotova stoji ponuda u visini pocetne cene (papir 10 EUR, busilica Nagel 10 EUR, Horizon SPF-20 1.000 EUR, Nagel Foldnak 100 EUR, dva noza Wohlenberg 76 po 500 EUR); dve savijacice Stahl jos bez ponude. Dopuna 28.12.2026: Horizon SPF-20 1.800 EUR, busilica Nagel 30 EUR, savijacica Stahl T36.4/36.4/KB-F 500 EUR (prva ponuda); Stahl T36/4-4-F-U jos bez ponude; ostalo isto.",
+  "status": "Ponude od 23.12.2026 16:01, zatvaranje od 20.01.2027 14:00. Razgledanje uz najavu. U listu oglasa uneto 8 lotova dorade i papira (stanje 23.12.2026, pre otvaranja ponuda). Dopuna 25.12.2026: na 6 od 8 unetih lotova stoji ponuda u visini pocetne cene (papir 10 EUR, busilica Nagel 10 EUR, Horizon SPF-20 1.000 EUR, Nagel Foldnak 100 EUR, dva noza Wohlenberg 76 po 500 EUR); dve savijacice Stahl jos bez ponude. Dopuna 28.12.2026: Horizon SPF-20 1.800 EUR, busilica Nagel 30 EUR, savijacica Stahl T36.4/36.4/KB-F 500 EUR (prva ponuda); Stahl T36/4-4-F-U jos bez ponude; ostalo isto. Dopuna 29.12.2026: papir (lot 22) 20 EUR, busilica Nagel 50 EUR; ostalo isto, Stahl T36/4-4-F-U i dalje bez ponude.",
   "pratiti": "Pratiti ponude na 8 unetih lotova do 20.01.2027; razgledanje dogovoriti preko kontakta sa strane aukcije. Naziv aukcije ima oznaku #1 - moguce su i sledece.",
   "link1": "https://www.troostwijkauctions.com/en/a/professional-graphic-printing-equipment-1-A1-55254",
   "link2": "https://bomaxa.com/sr/graficka-oprema/pregled/92",
@@ -718,5 +718,17 @@
   "link2": "https://www.machineseeker.com/g%C3%A4mmerler-rs+114/i-23497999",
   "izvor": "Machineseeker - strane dva oglasa, procitano 28.12.2026",
   "dodato": "2026-12-28"
+ },
+ {
+  "id": "t61",
+  "naziv": "Dnevnik Vojvodina pres d.o.o. - izdavac lista Dnevnik pred stecajem",
+  "mesto": "Srbija, Novi Sad",
+  "opis": "Po clanku Biznis.rs od 23.12.2026 izdavac novosadskog lista Dnevnik ocekuje stecaj: Poreska uprava je oko sest nedelja ranije blokirala racune firme, a direktorka je predala dokumentaciju za stecaj. Bez posla ostaju 84 zaposlena; stampano izdanje je prestalo da izlazi pocetkom decembra 2026. Firma je izdavac novina; stamparija i stamparska oprema se u clanku ne pominju.",
+  "status": "Stecaj jos nije otvoren po clanku (stanje 29.12.2026). Slab trag - nije poznato da li firma ima graficku opremu.",
+  "pratiti": "Pratiti ALSU (oglasi prodaje) ako se stecaj otvori; proveriti da li u imovini ima opreme za pripremu ili doradu.",
+  "link1": "https://biznis.rs/vesti/srbija/dnevnik-pred-stecajem-radnici-ostaju-bez-posla/",
+  "link2": "",
+  "izvor": "Biznis.rs - clanak procitan 29.12.2026",
+  "dodato": "2026-12-29"
  }
 ]

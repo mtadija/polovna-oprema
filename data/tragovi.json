@@ -72,18 +72,6 @@
   "dodato": "2026-11-23"
  },
  {
-  "id": "t07",
-  "naziv": "Aukcija Hard Cover Book Binders (aukcionar North East)",
-  "mesto": "SAD",
-  "opis": "Po opisu: linije Kolbus za brosirani i tvrdi povez, savijacice MBO, sivenje Smyth F 180, Muller sabirna i klamerica.",
-  "status": "Rok zatvaranja po stranici aukcije bio je 26.11.2026 u 09:00 po istocnom americkom vremenu; 27.11. aukcije vise nema u kalendaru. Na stranici i dalje stoji pregled opreme 01.12, pa ishod nije potvrdjen. Lokacija: SAD.",
-  "pratiti": "Otvoriti stranicu aukcije i proveriti lokaciju i lotove.",
-  "link1": "https://www.pressxchange.com/en/auctions/hard-cover-book-binders/7455/",
-  "link2": "https://www.pressxchange.com/en/auctions/",
-  "izvor": "pressXchange kalendar aukcija - procitano 27.11.2026",
-  "dodato": "2026-11-23"
- },
- {
   "id": "t08",
   "naziv": "Ostale aukcije iz kalendara pressXchange",
   "mesto": "SAD, Velika Britanija",
@@ -220,7 +208,7 @@
   "naziv": "ALSU - prodaja imovine stecajnih duznika",
   "mesto": "Srbija",
   "opis": "Pretraga polja Predmet (stamp, grafic, ofset, knjigovez, papir, savijac - cirilicom): nema aktivne prodaje graficke opreme. Jedini aktivan pogodak je Egzakta Medika u stecaju (Zemun), javno prikupljanje ponuda 24.12.2026, procenjena vrednost 473.241,29 RSD.",
-  "status": "Stanje 29.12.2026: nema aktivne prodaje graficke opreme; upit \"papir\" vraca samo prodaju Buducnost AD Jagodina kao pravnog lica, ostali upiti bez pogodaka.",
+  "status": "Stanje 30.12.2026: nema aktivne prodaje graficke opreme; upit \"papir\" vraca samo isti oglas 13118 (Buducnost AD Jagodina kao pravno lice), ostali upiti bez pogodaka.",
   "pratiti": "Ponavljati upit pri svakom pokretanju.",
   "link1": "https://alsu.gov.rs/ci/stecajni-postupak/oglasi-prodaje/",
   "link2": "",
@@ -592,7 +580,7 @@
   "naziv": "Folding Boxboard Eerbeek B.V. (FOLBB) - najava prodaje opreme fabrike kartona (NetBid br. 19957)",
   "mesto": "Holandija, Eerbeek (Coldenhovenseweg 12)",
   "opis": "Po clanku NOS od 29.08.2026 fabrika Folding Boxboard u Eerbeeku otisla je u stecaj u junu 2026, nastavka rada nema, proizvodnja prestaje; 160 zaposlenih. NetBid najavljuje aukciju opreme firme Folding Boxboard Eerbeek B.V. (na strani pise da se prodaje u ime vlasnika, stecaj se ne pominje): masina za troslojni karton (1963/2004/2005), rolo sekac Jagenberg Vari-Dur 85 (1987), dva poprecna sekaca Pasaban KSD 3500 / KSD 2900 (2009), poprecni sekac Jagenberg Synchro 165, linija za pakovanje paleta Reker. Nozevi, okretaci paleta i viljuskari nisu navedeni u najavi.",
-  "status": "Najava (Advance notice): aukcija u prvom kvartalu 2027, tacan datum nije objavljen; razgledanje i preuzimanje po dogovoru (stanje 16.12.2026) Dopuna 22.12.2026: kalendar aukcija auctionhq.com (procitan 22.12.2026) vodi aukciju NetBid za Folding Boxboard Eerbeek kao odlozenu, datum ce biti objavljen naknadno. Strana NetBid danas nije mogla da se otvori, pa ovo nije potvrdjeno kod aukcionara. Izvor: https://auctionhq.com/categories/printing-bindery-paper",
+  "status": "Najava (Advance notice): aukcija u prvom kvartalu 2027, tacan datum nije objavljen; razgledanje i preuzimanje po dogovoru (stanje 16.12.2026) Dopuna 22.12.2026: kalendar aukcija auctionhq.com (procitan 22.12.2026) vodi aukciju NetBid za Folding Boxboard Eerbeek kao odlozenu, datum ce biti objavljen naknadno. Strana NetBid danas nije mogla da se otvori, pa ovo nije potvrdjeno kod aukcionara. Izvor: https://auctionhq.com/categories/printing-bindery-paper Dopuna 30.12.2026: na faillissementsdossier.nl (procitano 30.12.2026) stecaj je proglasen 25.06.2026 (Rechtbank Gelderland), a pod aukcijama iz ovog stecaja navedene su dve: jedna za opremu fabricke vatrogasne jedinice, zatvaranje 11.01.2027, i druga \"Folding Boxboard Eerbeek B.V. uit faillissement\", zatvaranje 18.01.2027. Aukcionar i vreme nisu navedeni; nije potvrdjeno da li je to aukcija NetBid br. 19957. Strana NetBid danas nije procitana. Izvor: https://www.faillissementsdossier.nl/en/bankruptcy/1975829/folding-boxboard-eerbeek-b-v.aspx",
   "pratiti": "Fabrika kartona, ne stamparija - od interesa samo ako se pojave poprecni sekaci, nozevi, okretaci paleta ili viljuskari. Proveriti stranu NetBid u januaru 2027 kada izadje katalog.",
   "link1": "https://nos.nl/l/2628789",
   "link2": "https://www.netbid.com/en/auctions/33710646-33710643-paperboard-machine-equipment-and-packaging-from-folding-boxboard-eerbeek-b-v-folbb",
@@ -688,7 +676,7 @@
   "naziv": "Aukcija Troostwijk u Novoj Pazovi - Professional Graphic & Printing Equipment #1 (A1-55254)",
   "mesto": "Srbija, Nova Pazova",
   "opis": "Onlajn aukcija graficke opreme i opreme za kovertiranje i postu, 51 lot. Stampa: Heidelberg GTO 52-4 (2001), GTO VP 46 (1978), GTO 46 Z (1980), dve masine za stampu koverata Halm. Dorada: linija za brosure Horizon SPF-20 + VAC-100a + FC-20, dve savijacice Stahl T36, dva noza Wohlenberg 76, Nagel Foldnak 8, busilica Nagel Citoborma. Kovertirke Kern K686, Pitney Bowes, W+D BB300, Bell & Howell, Neopost; linija za pakovanje u foliju CMC Pratica; zalihe papira, koverata, folije i kutija. U oglasu ne pise cija je oprema ni da li je stecaj. Kontakt za preuzimanje je na domenu bomaxa.com, a Bomaxa se na svom sajtu predstavlja kao platforma za trgovinu polovnom i novom industrijskom opremom.",
-  "status": "Ponude od 23.12.2026 16:01, zatvaranje od 20.01.2027 14:00. Razgledanje uz najavu. U listu oglasa uneto 8 lotova dorade i papira (stanje 23.12.2026, pre otvaranja ponuda). Dopuna 25.12.2026: na 6 od 8 unetih lotova stoji ponuda u visini pocetne cene (papir 10 EUR, busilica Nagel 10 EUR, Horizon SPF-20 1.000 EUR, Nagel Foldnak 100 EUR, dva noza Wohlenberg 76 po 500 EUR); dve savijacice Stahl jos bez ponude. Dopuna 28.12.2026: Horizon SPF-20 1.800 EUR, busilica Nagel 30 EUR, savijacica Stahl T36.4/36.4/KB-F 500 EUR (prva ponuda); Stahl T36/4-4-F-U jos bez ponude; ostalo isto. Dopuna 29.12.2026: papir (lot 22) 20 EUR, busilica Nagel 50 EUR; ostalo isto, Stahl T36/4-4-F-U i dalje bez ponude.",
+  "status": "Ponude od 23.12.2026 16:01, zatvaranje od 20.01.2027 14:00. Razgledanje uz najavu. U listu oglasa uneto 8 lotova dorade i papira (stanje 23.12.2026, pre otvaranja ponuda). Dopuna 25.12.2026: na 6 od 8 unetih lotova stoji ponuda u visini pocetne cene (papir 10 EUR, busilica Nagel 10 EUR, Horizon SPF-20 1.000 EUR, Nagel Foldnak 100 EUR, dva noza Wohlenberg 76 po 500 EUR); dve savijacice Stahl jos bez ponude. Dopuna 28.12.2026: Horizon SPF-20 1.800 EUR, busilica Nagel 30 EUR, savijacica Stahl T36.4/36.4/KB-F 500 EUR (prva ponuda); Stahl T36/4-4-F-U jos bez ponude; ostalo isto. Dopuna 29.12.2026: papir (lot 22) 20 EUR, busilica Nagel 50 EUR; ostalo isto, Stahl T36/4-4-F-U i dalje bez ponude. Dopuna 30.12.2026: bez promene, iste ponude kao 29.12.",
   "pratiti": "Pratiti ponude na 8 unetih lotova do 20.01.2027; razgledanje dogovoriti preko kontakta sa strane aukcije. Naziv aukcije ima oznaku #1 - moguce su i sledece.",
   "link1": "https://www.troostwijkauctions.com/en/a/professional-graphic-printing-equipment-1-A1-55254",
   "link2": "https://bomaxa.com/sr/graficka-oprema/pregled/92",
@@ -724,11 +712,23 @@
   "naziv": "Dnevnik Vojvodina pres d.o.o. - izdavac lista Dnevnik pred stecajem",
   "mesto": "Srbija, Novi Sad",
   "opis": "Po clanku Biznis.rs od 23.12.2026 izdavac novosadskog lista Dnevnik ocekuje stecaj: Poreska uprava je oko sest nedelja ranije blokirala racune firme, a direktorka je predala dokumentaciju za stecaj. Bez posla ostaju 84 zaposlena; stampano izdanje je prestalo da izlazi pocetkom decembra 2026. Firma je izdavac novina; stamparija i stamparska oprema se u clanku ne pominju.",
-  "status": "Stecaj jos nije otvoren po clanku (stanje 29.12.2026). Slab trag - nije poznato da li firma ima graficku opremu.",
+  "status": "Stecaj jos nije otvoren po clanku (stanje 29.12.2026). Slab trag - nije poznato da li firma ima graficku opremu. Dopuna 30.12.2026: po clancima 021.rs i N1 od 24.12.2026 dokumentacija za stecaj predata je 22.12.2026; ocekuje se imenovanje stecajnog upravnika, stecaj jos nije otvoren. Stampano izdanje ne izlazi od 03.12.2026. Stamparija i oprema se ne pominju.",
   "pratiti": "Pratiti ALSU (oglasi prodaje) ako se stecaj otvori; proveriti da li u imovini ima opreme za pripremu ili doradu.",
   "link1": "https://biznis.rs/vesti/srbija/dnevnik-pred-stecajem-radnici-ostaju-bez-posla/",
   "link2": "",
   "izvor": "Biznis.rs - clanak procitan 29.12.2026",
   "dodato": "2026-12-29"
+ },
+ {
+  "id": "t62",
+  "naziv": "Tipografia La Marina - najavljena likvidacija, 17 zaposlenih",
+  "mesto": "Italija, Calenzano (Firenca)",
+  "opis": "Po clanku La Nazione od 28.12.2026 stamparija Tipografia La Marina iz Calenzana ide u likvidaciju drustva; 17 radnih mesta je ugrozeno i od 31.12.2026 radnici mogu ostati bez posla. Sindikat navodi neisplacenu decembarsku platu, otpremnine i doprinose. Po clanku gonews.it od 28.12.2026 rec je o mogucem stavljanju u likvidaciju; vrsta likvidacije (dobrovoljna ili sudska) nije navedena. Sta firma stampa, masine, likvidator i prodaja opreme se ne pominju.",
+  "status": "Najavljena likvidacija; sudski postupak nije potvrdjen. Prodaja ili aukcija opreme nije najavljena (stanje 30.12.2026).",
+  "pratiti": "Posle 31.12.2026 proveriti da li je likvidacija pokrenuta i ko je likvidator; utvrditi koje masine firma ima; pratiti Industrial Discount, astegiudiziarie.it i Portale delle Vendite Pubbliche.",
+  "link1": "https://www.lanazione.it/firenze/cronaca/fine-anno-amara-per-i-dipendenti-di-una-tipografia-azienda-in-liquidazione-rischiano-tutti-il-licenziamento-g6emt3jm",
+  "link2": "https://www.gonews.it/2026/12/28/calenzano-rischio-licenziamento-per-i-dipendenti-della-tipografia-la-marina/",
+  "izvor": "La Nazione i gonews.it - clanci od 28.12.2026, procitani 30.12.2026",
+  "dodato": "2026-12-30"
  }
 ]
